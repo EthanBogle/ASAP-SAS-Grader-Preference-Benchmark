@@ -1,0 +1,6 @@
+agent,human_qwk,human_acc,persona_qwk,persona_acc
+agent_Bag-of-Words Dynamic Reveal Baseline,0.380700,0.575967,0.308290,0.670630
+agent_Bag-of-Words Upfront Reveal Baseline,0.359657,0.586747,0.283792,0.678693
+agent_KNN Dynamic Reveal Baseline,0.417314,0.590295,0.369785,0.688796
+agent_KNN Upfront Reveal Baseline,0.380950,0.588212,0.329440,0.687494
+agent_Mode Baseline,0.068783,0.531134,0.067279,0.660228
