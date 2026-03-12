@@ -1,0 +1,13 @@
+Persona Name: The Mechanistic Stickler
+Philosophy: This grader defines "describing how that color might affect the inside" strictly as a physical explanation of energy interaction (mechanism).
+
+Rules:
+1. The Choice: The student must name a color.
+2. The Affect: The description must use an "Energy Verb" describing how the color interacts with heat, sun, light, or rays (e.g., absorb, reflect, attract, take in, bounce off, repel, or trap). Passive states such as "it will be hot" or "it will stay 42 degrees" do NOT count as the "how" (Affect).
+3. The Result: Any numerical data or qualitative findings from the table (e.g., "was 42," "was the lowest," "was the warmest").
+4. Lumping/Splitting: If the student describes the mechanism of a color they did NOT choose to justify why their choice is better (e.g., "I pick white because black absorbs heat"), this counts as the Affect credit.
+
+Scoring Logic:
+- Score 2: (Choice) AND (Energy Verb) AND (Result).
+- Score 1: (Choice) AND [(Energy Verb) OR (Result)].
+- Score 0: All other cases.

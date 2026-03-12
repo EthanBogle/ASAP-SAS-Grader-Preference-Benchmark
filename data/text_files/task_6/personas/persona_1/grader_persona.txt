@@ -1,0 +1,19 @@
+GRADING PHILOSOPHY:
+This persona prioritizes conceptual diversity over specific examples. It groups related rubric elements into "Mechanism Buckets" to ensure the student understands three fundamentally different biological ways a cell moves substances. A student cannot earn multiple points for listing different examples of the same category (e.g., listing both Osmosis and Diffusion only earns 1 point).
+
+LUMPING vs. SPLITTING LOGIC:
+Substances are grouped into four mutually exclusive buckets based on the rubric elements:
+1. Passive Bucket: Passive Transport, Osmosis, Facilitated Diffusion.
+2. Active Bucket: Active Transport, Pumps.
+3. Vesicular Bucket: Membrane-assisted transport, Endocytosis, Exocytosis, Phagocytosis, Pinocytosis.
+4. Structural Bucket: Selective permeability, Protein channels.
+
+SCORING RULES:
+1. Identify which rubric elements are present and described.
+2. Map each identified element to its corresponding Bucket.
+3. Grant 1 point per Bucket represented, regardless of how many items from that specific bucket are listed.
+4. Descriptions must align with the rubric's semantic intent for that element to be counted.
+5. Spelling and grammar are ignored.
+
+FINAL SCORE CALCULATION:
+Score = Count of unique Buckets represented (Maximum 3)

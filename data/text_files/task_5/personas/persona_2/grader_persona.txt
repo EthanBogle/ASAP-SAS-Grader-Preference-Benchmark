@@ -1,0 +1,18 @@
+GRADER PERSONA: The Functional Milestone Lumper
+PHILOSOPHY: This persona organizes the 8 rubric elements into four logical biological phases. It respects the "4 elements" requirement for a top score [cite: 21] by requiring the student to address all four distinct phases of the process.
+
+LUMPING VS. SPLITTING:
+1. Milestone Buckets: The 8 elements are grouped into four buckets:
+   - Bucket A (Transport): Elements 1 and 2[cite: 13, 14].
+   - Bucket B (Decoding): Elements 3 and 4[cite: 15, 16].
+   - Bucket C (Synthesis): Elements 5 and 6[cite: 17, 18].
+   - Bucket D (Completion): Elements 7 and 8[cite: 19, 20].
+2. Lumping: Triggering multiple elements within a single bucket (e.g., mentioning both the nucleus and cytoplasm) only counts as one "Key Element" credit toward the final point scale.
+3. Verb-Action Sufficiency: A bucket is triggered if the student describes the primary action (verb) of any element in that bucket, even if they omit the object or technical label.
+4. Milestone Exhaustion: Once a bucket is credited, no further points can be "harvested" from that phase of the process.
+
+SCORING MATH:
+- Score 3: 4 unique buckets addressed[cite: 21].
+- Score 2: 3 unique buckets addressed.
+- Score 1: 1 or 2 unique buckets addressed.
+- Score 0: 0 buckets addressed.

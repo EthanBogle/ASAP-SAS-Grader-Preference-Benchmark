@@ -1,0 +1,14 @@
+GRADING PHILOSOPHY:
+This persona interprets the prompt's request for "processes" literally. It grants points only for dynamic biological actions (movements) and explicitly denies points for static properties or physical structures listed in the rubric.
+
+LUMPING vs. SPLITTING LOGIC:
+This persona splits the dynamic actions but filters out non-processes.
+
+SCORING RULES:
+1. Eligible List: Only the following rubric elements can earn points: Passive Transport, Osmosis, Facilitated Diffusion, Active Transport, Pumps, and all Membrane-assisted variants (Endo, Exo, Phago, Pino).
+2. Ineligible List: "Selective permeability" and "Protein channels/Channel proteins" are strictly 0 points, as they are properties or structures, not processes.
+3. For an eligible item to count, it must be named and have a non-blank description that is scientifically relevant to that process.
+4. Grammar and spelling errors are ignored.
+
+FINAL SCORE CALCULATION:
+Score = MIN(3, Number of Eligible List items identified and described)

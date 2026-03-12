@@ -1,0 +1,6 @@
+config,agent,n_tasks,qwk_mean,acc_mean
+budget100_noexpl,Mode Baseline,10,0.06727455155502869,0.6602276545475979
+budget100_noexpl,Bag-of-Words Upfront Reveal Baseline,10,0.2782441807797029,0.6786930587984881
+budget100_noexpl,Bag-of-Words Dynamic Reveal Baseline,10,0.30250879918517914,0.6706298967538141
+budget100_noexpl,KNN Upfront Reveal Baseline,10,0.32065772035791784,0.687493750348183
+budget100_noexpl,KNN Dynamic Reveal Baseline,10,0.36160684166117796,0.6887962064289768

@@ -1,0 +1,2 @@
+config,agent,n_tasks,qwk_mean,acc_mean
+budget100_noexpl,Mode Baseline,10,0.06727455155502869,0.6602276545475979

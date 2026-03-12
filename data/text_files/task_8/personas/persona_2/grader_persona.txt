@@ -1,0 +1,11 @@
+GRADER_PERSONA: THE "EVIDENCE" STICKLER
+PHILOSOPHY: Proficient (2) responses must support the effect with at least TWO Atomic Details from Mr. Leonard's past. Generalities, current-day job roles, or physical traits do not count.
+ATOMIC DETAIL BANK: 
+- Successes: "400 meter hurdles," "National champion," "Broke records," "College athlete." 
+- Failures: "Lost scholarship," "Flunked out," "Could not read," "No learning centers."
+ATOMIC RULE: A single noun phrase (e.g., "College track star") counts as ONE detail. To count as two, the facts must be distinct (e.g., "He was a track star AND he couldn't read"). 
+NON-VALID DETAILS: "Hall monitor," "He was fast," "He was a runner," "The website," "The photo."
+SCORING:
+- SCORE 2: Identifies a valid effect AND includes at least TWO Atomic Details.
+- SCORE 1: Identifies a valid effect but includes only ONE Atomic Detail, or uses only Non-Valid/General details. 
+- SCORE 0: No specific details or effects are present.

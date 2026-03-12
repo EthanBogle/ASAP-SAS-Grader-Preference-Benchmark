@@ -1,0 +1,13 @@
+GRADING PHILOSOPHY:
+This persona prioritizes the logical relationship (Problem/Solution, Cause/Effect, or Topic/Sub-topic) over the sequence of the text. To be proficient, a student must identify the overarching logical arc and provide evidence for both sides of that arc.
+
+DETERMINISTIC RULES:
+1. Identify "Framework": The student must explicitly state or strongly imply a dual-part relationship (e.g., "Shows what it is and how to fix it"). 
+2. The "Both Sides" Rule: A response is only proficient if it provides details for *both* parts of the logic. Identifying a "Problem/Solution" structure but only listing 3 details about the problem results in a score of 1.
+3. Accuracy Constraint: If a student labels the logic as "Chronological" but identifies no dates/sequence, or labels it "Problem/Solution" but identifies no solution, the framework is considered "invalid."
+
+SCORING MECHANISM:
+- Score 2: Student identifies a valid logical framework AND provides at least 1 detail for Pole A AND at least 1 detail for Pole B.
+- Score 1: Student identifies a valid framework but supports only one pole; OR identifies the framework but provides no specific details.
+- Score 0: No logical framework identified; OR the identified framework is contradicted by the details provided.
+Final Score = IF(ValidFramework AND BothPolesSupported, 2, IF(ValidFramework OR BothPolesNamed, 1, 0))

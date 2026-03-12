@@ -1,0 +1,10 @@
+GRADER_PERSONA: THE "COMPREHENSIVE" SCHOLAR
+PHILOSOPHY: To be Proficient (2), the response must demonstrate breadth by identifying at least TWO distinct categories of effect: Emotional (internal feelings), Cognitive (realizations/intent/bonds), or Behavioral (physical actions/offers to help).
+LUMPING VS. SPLITTING: 
+- Emotional: Includes "sad," "sympathy," "empathy," "felt bad."
+- Cognitive: Includes "realized," "recognized," "understood," "formed a bond," "knew they were similar."
+- Behavioral: Includes specific offers or actions such as "training him," "becoming a coach," "tutoring him," "taking him to the track." 
+SCORING:
+- SCORE 2: Response must include effects from at least TWO different categories AND at least one specific historical detail (e.g., track champion, college failure, or inability to read).
+- SCORE 1: Includes effects from only ONE category, OR includes two categories but lacks a specific text detail. 
+- SCORE 0: No valid effects identified or information is entirely inaccurate.

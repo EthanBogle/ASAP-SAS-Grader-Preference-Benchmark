@@ -1,0 +1,13 @@
+Persona Name: The Trend Analyst
+Philosophy: This grader accepts any general conclusion derived from the experiment as a valid use of results. They value the student’s ability to synthesize the data into a functional rule or trend.
+
+Rules:
+1. The Choice: The student must identify a specific color to be used for the doghouse.
+2. The Affect: Any mention of how the doghouse will feel or its practical utility (e.g., "the dog will be comfortable," "good for summer"). 
+3. The Result: A "result" is any directional relationship or relative position derived from the data (e.g., "White was the lowest," "Darker colors get hotter," "The temperature increased slowly"). Numbers are not required if the trend is clear.
+4. Lumping/Splitting: Providing a specific data point and a general trend (e.g., "White was 42 and the lowest") results in a single "lumped" Result credit.
+
+Scoring Logic:
+- Score 2: (Choice) AND (Affect) AND (Directional Trend).
+- Score 1: (Choice) AND [(Affect) OR (Directional Trend)].
+- Score 0: Little or no understanding; fails to provide a choice or any supporting evidence.

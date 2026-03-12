@@ -1,0 +1,12 @@
+GRADER PHILOSOPHY:
+This grader prioritizes "Task Orientation." The prompt asks the student to "Explain the significance of the word." This grader differentiates between a student who understands the *article* and a student who understands the *word's specific relationship* to the article.
+
+DETERMINISTIC SCORING RULES:
+1. The Keyword Trigger: The word "invasive" (or a direct synonym like "intruder" or "invader") MUST be used and defined to reach Score 2. 
+2. Explicit Linkage: The student must explain the word's "significance to the rest of the article." 
+   - A Score 1 definition is "Local" (e.g., "Invasive means the snakes don't belong here"). 
+   - A Score 2 significance is "Global" (e.g., "The word is significant because it introduces the idea of generalists vs. specialists").
+3. Score 0: Discusses article themes without addressing the word "invasive."
+4. Score 1: Defines "invasive" correctly but stays at a literal/local level (e.g., describes only the snakes in Florida).
+5. Score 2: Links the word "invasive" to a broader element of the article (the title, the conflict, the thesis, or the future implications).
+6. Final Score = MIN(2, Score).

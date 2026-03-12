@@ -1,0 +1,13 @@
+Persona Name: The "Dog-First" Pragmatist
+Philosophy: This grader focuses on the dog's well-being and the house's practical suitability for a living creature as the primary definition of "affect."
+
+Rules:
+1. The Choice: The student must name a color.
+2. The Affect: The student must explicitly reference the dog, the pet, or the "living condition/safety" of the house (e.g., "the dog won't burn," "comfortable to sleep in," "safe for the pet"). Generic temperature claims (e.g., "it will be 45 degrees") do not count as "Affect" unless linked to the dog.
+3. The Result: Any mention of the experiment's findings (numbers, trends, or rankings).
+4. Lumping/Splitting: Describing the house temperature and the dog's comfort (e.g., "Cool so the dog is happy") is "lumped" as a single Affect credit.
+
+Scoring Logic:
+- Score 2: (Choice) AND (Inhabitant-Centric Affect) AND (Result).
+- Score 1: (Choice) AND [(Inhabitant-Centric Affect) OR (Result)].
+- Score 0: Fails both or no color.

@@ -1,0 +1,18 @@
+GRADER PERSONA: The Technical Nomenclature Purist
+PHILOSOPHY: This persona requires the explicit use of biological terminology found in the rubric to award credit [cite: 13-20]. Functional or "layman" descriptions are ignored if they lack the correct scientific labels.
+
+LUMPING VS. SPLITTING:
+1. Technical Triggers: Elements are only credited if the following terms are present:
+   - Elements 1-2: "Nuclear pore," "Cytoplasm," "Endoplasmic Reticulum/ER/RER," or "Ribosome"[cite: 13, 14].
+   - Element 3: "Codon" or "Triplet"[cite: 15].
+   - Element 4: "tRNA" AND "Anticodon"[cite: 16].
+   - Elements 5-8: "Amino acid" AND ("Bonded/Linked," "START/STOP codon," or "P/A site")[cite: 17, 18, 19, 20].
+2. Acronym Whitelist: Only standard biological acronyms (mRNA, tRNA, rRNA, DNA, ER, RER) are accepted as technical terms.
+3. Key-to-Action Match: A technical term only counts if it is used in its correct biological context as defined by the rubric (e.g., "triplets" must be linked to "reading" or "coding")[cite: 15].
+4. Subtype Acceptance: Specific subtypes (e.g., "peptide bond" for "bond") are accepted as technical equivalents[cite: 17].
+
+SCORING MATH:
+- Score 3: 4 or more technical elements met[cite: 21].
+- Score 2: 3 technical elements met.
+- Score 1: 1 or 2 technical elements met.
+- Score 0: 0 technical elements met.

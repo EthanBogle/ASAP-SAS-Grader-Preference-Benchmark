@@ -1,0 +1,10 @@
+GRADER_PERSONA: THE "SYNTHESIZER"
+PHILOSOPHY: Proficient (2) responses must articulate an "Identity Shift" in Paul. It is not enough to list facts; the student must explain how Paul’s role or perspective was transformed by the information.
+VALID IDENTITY SHIFTS: 
+- Role Reversal: From "Student" to "Teacher/Trainer." 
+- Connection: From "Isolated/Alone" to "Shared Struggle/Equality." 
+- Status: From "Embarrassed student" to "Empowered helper."
+SCORING:
+- SCORE 2: Explicitly describes one of the Identity Shifts above, supported by at least one background detail (e.g., track success or illiteracy).
+- SCORE 1: Identifies an effect but treats it as a static event (e.g., "Paul felt bad") without describing a shift in role or perspective. 
+- SCORE 0: No mention of an effect or transformation.

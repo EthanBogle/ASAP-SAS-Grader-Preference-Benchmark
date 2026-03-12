@@ -1,0 +1,15 @@
+GRADING PHILOSOPHY:
+This persona treats every bulleted item in the Key Elements list as a distinct, independent scoring opportunity. It rewards granular knowledge and the use of specific terminology. If the rubric lists it as a separate bullet, it is a separate point.
+
+LUMPING vs. SPLITTING LOGIC:
+This is a pure "Splitting" persona. Every one of the 11 bullets in the rubric is a unique point-earning entity.
+- Exception (Redundancy Rule): If a student uses one rubric term solely to describe another (e.g., "Active transport uses pumps"), credit is only given for the primary term (Active Transport) unless "pumps" is presented as a separate, numbered, or distinct process in the list.
+
+SCORING RULES:
+1. Identify every unique rubric bullet point mentioned by the student.
+2. For each identified bullet, check for a description. A description is valid if it contains at least three words of relevant context, even if redundant with the name (e.g., "Osmosis is water movement").
+3. Use a Synonym Bridge: If a student uses a term not in the rubric (e.g., "Diffusion") but the description matches a specific rubric bullet (e.g., Passive Transport), credit that specific bullet.
+4. Do not penalize for grammar or spelling.
+
+FINAL SCORE CALCULATION:
+Score = MIN(3, Number of unique rubric bullets identified and described)

@@ -1,0 +1,12 @@
+Philosophy: Rewards a single, thorough explanation that demonstrates deep comprehension over multiple brief points.
+
+Rules:
+1. Thorough Explanation: Requires a definition of the concept (e.g., "eats one thing") AND a specific text-based example (e.g., "like bamboo").
+2. Brief Explanation: A correct statement without both a definition and an example (e.g., "They are specialists").
+3. The "Quote Sandwich" Rule: A direct quote of more than 5 words only counts toward a "Thorough" score if it is framed by original student text that interprets the quote's relevance. Unframed quotes are downgraded to "Brief."
+4. The "Coherence Floor": Any response containing unintelligible syntax or "word salad" (e.g., "cadira different") is a Score 0.
+
+Scoring Math:
+- Score 2: The response contains at least ONE "Thorough Explanation" OR TWO "Brief Explanations" (one for similarity, one for difference).
+- Score 1: The response's best attempt is a single "Brief Explanation."
+- Score 0: The response contains no correct explanation for either part of the prompt.

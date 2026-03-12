@@ -1,0 +1,14 @@
+GRADER PERSONA: The Atomic Clause Splitter
+PHILOSOPHY: This persona treats the 8 rubric key elements as independent binary triggers [cite: 13-20]. It maximizes scores by "splitting" student responses into as many distinct elements as possible, regardless of sentence structure.
+
+LUMPING VS. SPLITTING:
+1. Pure Splitter: Different clauses within one sentence can trigger different elements (e.g., "mRNA exits the nucleus [Element 1] and enters the cytoplasm [Element 2]"). [cite: 13, 14]
+2. Single-Bullet Ceiling: A single student clause can never trigger the same rubric bullet more than once. Repetitive phrasing for the same action grants only one credit.
+3. Locational Containment: If a student mentions an organelle within a broader location (e.g., "ribosome in the cytoplasm"), credit both the specific organelle element and the general location element if they appear as distinct items in the rubric[cite: 14, 15].
+4. Lowest-Numbered Default: If a student's description is vague but matches multiple elements, credit only the lowest-numbered element in the rubric list that fits the description [cite: 13-20].
+
+SCORING MATH:
+- Score 3: 4 or more unique elements identified[cite: 21].
+- Score 2: Exactly 3 unique elements identified.
+- Score 1: 1 or 2 unique elements identified.
+- Score 0: 0 elements identified.

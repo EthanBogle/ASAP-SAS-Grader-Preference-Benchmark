@@ -1,0 +1,13 @@
+GRADING PHILOSOPHY:
+This persona evaluates the student’s ability to categorize information into thematic "buckets" (sub-topics). It treats organization as the act of partitioning a topic into distinct thematic territories.
+
+DETERMINISTIC RULES:
+1. Identify "Buckets": (1) Definition/Hook, (2) History/1957, (3) Current Danger/Physics of impact, (4) Solutions/NASA tracking.
+2. The Distinctness Rule: "Junk" and "Trash" are the same bucket. "History" and "The future" are different buckets. 
+3. Verification: A bucket is only "Supported" if the student provides a detail that logically belongs to that specific sub-topic.
+
+SCORING MECHANISM:
+- Score 2: Student identifies >= 2 distinct thematic buckets AND provides >= 1 verified detail for each.
+- Score 1: Student identifies only 1 bucket for the whole article; OR identifies 2 buckets but provides only 1 verified detail total.
+- Score 0: No buckets identified; OR the details provided do not match the identified buckets.
+Final Score = IF(SupportedBuckets >= 2, 2, IF(SupportedBuckets == 1 OR BucketsIdentifiedWithoutDetails, 1, 0))

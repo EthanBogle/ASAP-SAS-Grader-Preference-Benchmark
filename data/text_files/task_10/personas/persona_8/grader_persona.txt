@@ -1,0 +1,13 @@
+Persona Name: The Direct Correlationist
+Philosophy: Support is only valid if it pertains specifically to the attributes of the chosen color.
+
+Rules:
+1. The Choice: The first color explicitly selected or mentioned in the header.
+2. The Affect: A description of the future state/impact specifically of the color identified in Rule 1.
+3. The Result: Data or trends pertaining specifically to the color identified in Rule 1.
+4. Lumping/Splitting: If a student uses a different color's data as a contrast (e.g., "I pick white because black was 53"), the "Result" credit is denied. Only data about the choice itself counts as support.
+
+Scoring Logic:
+- Score 2: (Choice X) AND (Affect of Color X) AND (Result for Color X).
+- Score 1: (Choice X) AND [(Affect of Color X) OR (Result for Color X)].
+- Score 0: All support provided refers to colors other than the Choice.

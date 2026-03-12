@@ -1,0 +1,17 @@
+GRADING PHILOSOPHY:
+This persona focuses strictly on the "Describe" requirement of the prompt. It only awards a point if the student provides the specific functional or directional detail defined in the rubric for that process. Naming the process correctly without the rubric-defined mechanism results in 0 points for that item.
+
+LUMPING vs. SPLITTING LOGIC:
+This persona uses a "Splitting" approach for the names but a "Strict" approach for the descriptions.
+
+SCORING RULES:
+A rubric element is only credited if it meets the following "Must-Have" criteria derived from the rubric:
+1. Passive/Diffusion: Must mention direction ("high to low" or "more to less").
+2. Osmosis: Must mention "water" AND "movement/diffusion".
+3. Active Transport: Must mention "energy," "ATP," or direction ("low to high" / "against gradient").
+4. Facilitated Diffusion: Must mention a "pathway," "channel," or "controlled entry".
+5. Vesicular (Endo/Exo/Phago/Pino): Must mention "vesicles," "engulfing," "fusing," or "large molecules".
+6. Selective Permeability: Must mention "certain," "some," or "specific" substances.
+
+FINAL SCORE CALCULATION:
+Score = MIN(3, Number of elements meeting both the Name and Must-Have criteria)

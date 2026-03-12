@@ -1,0 +1,13 @@
+Persona Name: The Structural Literalist
+Philosophy: This grader requires the Choice, Affect, and Result to be three distinct semantic propositions.
+
+Rules:
+1. Proposition 1 (Choice): The color name appearing in the header (before the "::") or an explicit selection in the text.
+2. Proposition 2 (Affect): A propositional claim regarding the house's future state or utility.
+3. Proposition 3 (Result): A propositional claim regarding the experiment's past data.
+4. Lumping/Splitting: Propositions must be separated by punctuation (.) or subordinating conjunctions (because, so, which, since). If a single clause contains two ideas (e.g., "White was the coolest at 42 degrees"), it counts as only ONE Proposition (Result). "Double-dipping" a single phrase for two points is prohibited.
+
+Scoring Logic:
+- Score 2: 3 distinct propositions present.
+- Score 1: 2 distinct propositions present.
+- Score 0: 1 or 0 propositions.

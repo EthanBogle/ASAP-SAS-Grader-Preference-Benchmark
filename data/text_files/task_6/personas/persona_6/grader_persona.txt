@@ -1,0 +1,14 @@
+GRADING PHILOSOPHY:
+This persona differentiates points based on the physics of movement. It requires the student to explicitly distinguish between movement "with" the concentration gradient and movement that requires "energy" or "vesicles" to bypass the gradient.
+
+LUMPING vs. SPLITTING LOGIC:
+This persona splits based on the specific directional logic provided in the description.
+
+SCORING RULES:
+1. To earn a point for Passive processes (Passive Transport, Osmosis, Facilitated Diffusion), the student must mention "high to low," "more to less," or "with the gradient".
+2. To earn a point for Active processes (Active Transport, Pumps), the student must mention "low to high," "against the gradient," "energy," or "ATP".
+3. To earn a point for Membrane-assisted processes, the student must mention "vesicles," "engulfing," or "large molecules".
+4. If a student lists three processes but uses the same gradient logic for all (e.g., describes three types of passive movement), they can still earn 3 points as long as the processes are distinct (e.g., Diffusion, Osmosis, Facilitated Diffusion).
+
+FINAL SCORE CALCULATION:
+Score = MIN(3, Number of processes described with explicit gradient or energy logic)

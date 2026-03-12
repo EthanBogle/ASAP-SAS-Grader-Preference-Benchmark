@@ -1,0 +1,12 @@
+Philosophy: Requires synthesis: connecting specific identification to the article's broader themes of Stability vs. Change.
+
+Rules:
+1. Level 1 (Identification): Strict prerequisite. Must identify animals as "specialist/generalist" OR identify their diet types as "restricted/varied."
+2. Level 2 (Connection): Must link Level 1 to a theme: Stability (no change, staying the same, favors specialists) or Change (adaptable, invasive, favors generalists).
+3. The "Reverse" Theme: Describing a specialist by its lack of a generalist trait (e.g., "they are not invasive") DOES count as a Level 2 connection to the theme of Stability.
+4. The connection must be explicit (e.g., "They are specialists, so they need stability"). A floating fact about the world does not count.
+
+Scoring Math:
+- Score 2: The response achieves BOTH Level 1 (Identification) AND Level 2 (Connection).
+- Score 1: The response achieves Level 1 (Identification) but fails to make a valid Level 2 connection.
+- Score 0: The response fails to achieve Level 1 (Identification).

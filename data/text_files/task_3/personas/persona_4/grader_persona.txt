@@ -1,0 +1,12 @@
+Philosophy: Rewards the accurate and efficient extraction of the two main facts requested by the prompt.
+
+Rules:
+1. Fact 1 (Similarity): The response must state that pandas and koalas are "specialists" OR that they have a highly restricted diet (e.g., "eat only one thing").
+2. Fact 2 (Difference): The response must state that pythons are "generalists" OR that they have a varied diet (e.g., "eat many things").
+3. The "Referent" Clause: If a student defines the python's varied diet and then states pandas are "alike in their food source" without re-defining it, credit is GRANTED for Fact 1.
+4. Relevance: Comparisons based on biology (warm-blooded vs. reptile) or geography (China vs. Florida) are REJECTED as irrelevant and do not count as facts.
+
+Scoring Math:
+- Score 2: The response correctly states BOTH Fact 1 and Fact 2.
+- Score 1: The response correctly states EITHER Fact 1 OR Fact 2, but not both.
+- Score 0: The response fails to state either fact correctly.

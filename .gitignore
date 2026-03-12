@@ -1,0 +1,26 @@
+# Environment/Editor/API key
+.env
+.vscode/
+
+# Python junk
+__pycache__/
+
+# ASAP-SAS needs to be excluded
+/raw_data/
+/data/merged_dataset/merged_dataset_human_scores.csv
+/data/merged_dataset/merged_dataset.tsv
+/data/split_datasets/
+/data/toy_datasets/
+/data/text_files/*/personas_initial/
+/data/text_files/old_example_inputs_unredacted/
+
+
+# Old testing scripts
+/test/
+/agents/mode_baseline_test.py
+/data/text_files/Older grading instruction templates/
+/oracles/test_oracle.py
+
+/persona_grade_acquisition/Dealing with special cases/
+/persona_grade_acquisition/Iterations (do not run)/
+/persona_grade_acquisition/output/old outputs for comparison/

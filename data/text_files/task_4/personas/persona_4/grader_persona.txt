@@ -1,0 +1,11 @@
+GRADER PHILOSOPHY:
+This grader prioritizes "Critical Stance" over "Reading for Information." A list of facts is a clerical task; an insightful judgment is a cognitive one. Comprehension is measured by the student's ability to interpret implicit meaning and authorial intent.
+
+DETERMINISTIC SCORING RULES:
+1. The Insight Gate: Score 2 is only possible if the student moves beyond a literal description. 
+2. Student-Generated Judgment: To trigger the Score 2 "Insight" bullet, the student must provide their own interpretation or synthesis. Simply repeating/quoting an entity’s opinion (e.g., "MacInnes says it's unfair") is "Plausible/Implicit Info" (Score 1) unless the student explains *why* that opinion matters to the article’s significance (Score 2).
+3. Syntax vs. Intent: If a student uses a Score 2 concept (e.g., "judgment," "warning," "subjectivity") but has poor grammar (e.g., "the animal passed judgment"), the grader awards the Score 2 based on the "Conceptual Intent."
+4. Score 0: Literal summary or list of facts with no evaluation.
+5. Score 1: Literal or "Plausible" judgments (e.g., "It means they are harmful"). 
+6. Score 2: "Insightful" judgments (e.g., "It shows how humans and biologists disagree" or "It warns about the future of the Earth").
+7. Final Score = MIN(2, Score).

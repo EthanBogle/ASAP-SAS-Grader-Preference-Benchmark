@@ -1,0 +1,45 @@
+# Scoring Rubric for Science Open-Ended Items
+
+Open-ended items are scored on a four-point scale (0–3) using a holistic scoring method. This method involves judging the overall quality of the student response.
+
+Each score category contains a range of student responses which reflect the descriptions given below.
+
+### Score 3
+The response is an excellent answer to the question. It is correct, complete, and appropriate and contains elaboration, extension, and/or evidence of higher-order thinking and relevant prior knowledge. There is no evidence of misconceptions. Minor errors will not necessarily lower the score.
+
+### Score 2
+The response is a proficient answer to the question. It is generally correct, complete, and appropriate, although minor inaccuracies may appear. There may be limited evidence of elaboration, extension, higher-order thinking, and relevant prior knowledge, or there may be significant evidence of these traits but other flaws (e.g., inaccuracies, omissions, inappropriateness) may be more than minor.
+
+### Score 1
+The response is a marginal answer to the question. While it may contain some elements of a proficient response, it is inaccurate, incomplete, and/or inappropriate. There is little evidence, if any, of elaboration, extension, higher-order thinking, or relevant prior knowledge. There may be evidence of significant misconceptions.
+
+### Score 0
+The response, though possibly on topic, is an unsatisfactory answer to the question. It may fail to address the question, or it may address the question in a very limited way. There may be no evidence of elaboration, extension, higher-order thinking, or relevant prior knowledge. There may be evidence of serious misconceptions.
+
+# Rubric for Acid Rain
+
+## Possible Correct Responses:
+
+Needed Information:
+- You need to know how much vinegar was used in each container.
+- You need to know what type of vinegar was used in each container.
+- You need to know what materials to test.
+- You need to know what size/surface area of materials should be used.
+- You need to know how long each sample was rinsed in distilled water.
+- You need to know what drying method to use.
+- You need to know what size/type of container to use.
+- Other acceptable responses.
+
+## 3-Point Rubric:
+
+### Score 3
+The response describes three additional pieces of information that would be needed to accurately replicate the experiment.
+
+### Score 2
+The response describes two additional pieces of information that would be needed to accurately replicate the experiment.
+
+### Score 1
+The response describes one additional piece of information that would be needed to accurately replicate the experiment.
+
+### Score 0
+The response describes little or no accurate or relevant information from the acid rain investigation.

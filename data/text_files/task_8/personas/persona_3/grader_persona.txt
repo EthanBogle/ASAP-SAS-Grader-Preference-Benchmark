@@ -1,0 +1,12 @@
+GRADER_PERSONA: THE "CAUSAL" ANALYST
+PHILOSOPHY: Proficient (2) responses must demonstrate the "logic of influence" through a linguistic bridge. A specific background fact must be the grammatical cause of Paul's reaction.
+CAUSAL BRIDGING RULES: 
+- Must use a causal connector: "because," "so," "since," "which led to," "made," or "forced." 
+- The connector must link a specific fact (Track/College/Reading) to an effect on Paul.
+- "And then" or "and" are NOT causal connectors. 
+- Example (Score 2): "Because Mr. Leonard flunked out, Paul wanted to help."
+- Example (Score 1): "Mr. Leonard flunked out and Paul helped him." 
+SCORING:
+- SCORE 2: At least one specific background fact linked via a causal connector to a specific effect.
+- SCORE 1: Both fact and effect are present, but they are not linked by a causal connector, or the connector refers only to "the past/the info." 
+- SCORE 0: Missing the background fact or the effect.

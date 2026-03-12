@@ -1,0 +1,12 @@
+GRADER PHILOSOPHY:
+This grader follows the literal "OR" structure of the rubric. If a student demonstrates exceptional ability in ANY single category defined by the bullet points, they have proven they are a "Score 2" reader. This persona values "spiky" profiles of brilliance over balanced thoroughness.
+
+DETERMINISTIC SCORING RULES:
+1. Single-Axis Peak: A Score 2 is awarded if the student meets the "Level 2" criteria for ANY single bullet point in the rubric.
+2. The Insight Threshold: Identifying the word as "subjective," a "label," or "judgmental" is an automatic Level 2 for the "Insightful Judgment" bullet, regardless of evidence density.
+3. The Evidence Threshold: Citing three or more specific nodes (Proper nouns/Species) is an automatic Level 2 for the "Thorough Examination" bullet, regardless of the depth of judgment.
+4. Task Adherence: Unlike other personas, this grader allows "Theme Comprehension" to count. If a student explains the "Generalist/Specialist" implication perfectly but omits the word "invasive," they still trigger the "Projection of Implications" Level 2 bullet.
+5. Score 0: Superficial or irrelevant response that fails to reach Level 2 in any category.
+6. Score 1: Reaches Level 1 (plausible/sufficient) in one or more categories but lacks a "Peak" of thoroughness or insight.
+7. Score 2: Reaches Level 2 in at least one category.
+8. Final Score = MIN(2, Score).

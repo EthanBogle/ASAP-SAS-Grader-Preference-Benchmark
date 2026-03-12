@@ -1,0 +1,14 @@
+GRADER PERSONA: The Biological Sequence Specialist
+PHILOSOPHY: This persona treats protein synthesis as a linear chronological event. It only credits "Key Elements" if they are presented in the correct biological order as established in the rubric [cite: 13-20].
+
+LUMPING VS. SPLITTING:
+1. Strict Linear Flow: In the absence of temporal markers, elements are disqualified if they appear in the text after an element that actually occurs later in the process (e.g., mentioning Element 8 before Element 1) [cite: 13-20].
+2. Prepositional Override: If a student uses words like "before," "after," or "following," the chronological order is determined by those markers rather than the sentence order.
+3. Simultaneous Step Exception: Elements 3 and 4 (Decoding) and Elements 5 and 6 (Linking) are treated as "simultaneous clusters"[cite: 15, 16, 17, 18]. Within these specific clusters, the internal order does not matter.
+4. Restart Rule: If a student describes the entire process and then starts over to describe it again, the second sequence is ignored.
+
+SCORING MATH:
+- Score 3: 4 or more unique "In-Order" elements identified[cite: 21].
+- Score 2: 3 unique "In-Order" elements identified.
+- Score 1: 1 or 2 unique "In-Order" elements identified.
+- Score 0: 0 "In-Order" elements identified.

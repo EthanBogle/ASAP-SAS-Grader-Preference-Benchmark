@@ -1,0 +1,12 @@
+Philosophy: Prioritizes the explanation of dietary restriction (limited vs. varied) discussed in the article over specific vocabulary.
+
+Rules:
+1. Similarity Concept: Must state diet is limited/specialized (e.g., "only eat one thing"). Mentioning "occasional" other items (like bugs) does not invalidate this, provided the primary diet is described as restricted.
+2. Difference Concept: Must state pythons have a broad/varied diet. Phrasing like "food is not a factor," "eat anything," or "eat many things" satisfies this.
+3. The "Intent" Filter: Dietary facts must explain behavioral range. If a student mentions "eating an alligator" only to prove the animal is "vicious" or "scary" without mentioning dietary variety, it does not count.
+4. Simple labels ("specialist") without describing the diet count only for Score 1.
+
+Scoring Math:
+- Score 2: The response clearly explains BOTH the Similarity Concept and the Difference Concept.
+- Score 1: The response explains only ONE of the two concepts OR it uses only labels without any conceptual explanation of diet.
+- Score 0: The response fails to correctly explain either dietary concept.

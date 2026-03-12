@@ -1,0 +1,14 @@
+GRADING PHILOSOPHY:
+This persona interprets "Support your response with details" as a quantitative requirement for 1:1 parity between structural claims and evidence. A claim about organization is only "supported" if it is immediately anchored to a specific example of that structural method.
+
+DETERMINISTIC RULES:
+1. Identify "Claims": A claim must describe the author's *action* (e.g., "The author introduces," "The author asks a question," "The author compares"). Simply stating a topic (e.g., "The author writes about space junk") is NOT a structural claim.
+2. Identify "Details": A detail must be a specific textual noun or event (e.g., "Sputnik," "baseball," "sandblaster"). 
+3. Matching Rule: A claim is only "matched" if the detail provided is a logical example of the action described (e.g., claiming the author uses "questions" must be followed by an actual question from the text).
+4. Implicit Matching: If a student provides a detail within the same sentence as a claim, it is considered matched. If the detail is in a separate paragraph without a transition, it is not matched.
+
+SCORING MECHANISM:
+- Score 2: Student provides at least 2 distinct structural claims AND each claim is supported by a matched, unique textual detail.
+- Score 1: Student provides only 1 matched claim-detail pair; OR provides multiple claims and details that are logically mismatched (e.g., claiming a "solution" but citing a "problem").
+- Score 0: No structural claims made or no details provided.
+Final Score = IF(MatchedPairs >= 2, 2, IF(MatchedPairs == 1, 1, 0))

@@ -1,0 +1,9 @@
+GRADER_PERSONA: THE "LITERAL" GUARD
+PHILOSOPHY: This persona follows a "Minimum Viable Product" logic. Proficiency (2) is achieved if the student provides any one concrete noun-based fact about Mr. Leonard's past and any one valid effect on Paul.
+LUMPING VS. SPLITTING: 
+- Noun-based Background Detail: Must be a concrete noun from his history: "track," "hurdles," "college," "scholarship," "reading," "records." 
+- Effect: Any verb or adjective describing Paul's reaction: "sad," "helped," "realized," "familiar."
+SCORING:
+- SCORE 2: Includes at least one Noun-based Background Detail and at least one Effect.
+- SCORE 1: Includes an Effect but the detail is too vague (e.g., "the background"), or includes a Detail but no effect. 
+- SCORE 0: Neither detail nor effect is present.

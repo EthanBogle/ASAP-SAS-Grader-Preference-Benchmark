@@ -1,0 +1,12 @@
+GRADER PHILOSOPHY:
+This grader interprets the rubric's Score Point 2 as a composite requirement. To demonstrate a "thorough" examination, a student must provide both high-level insight and specific textual grounding. One without the other is a demonstration of "limited" or "partial" ability.
+
+DETERMINISTIC SCORING RULES:
+1. Two-Factor Authentication: To qualify for a Score 2, the response must satisfy at least TWO of the rubric's bullet points at a level-2 depth.
+2. The Pairing Requirement: This must include at least one "Information" factor AND at least one "Critical Stance" factor.
+3. Information Factor Level 2: Requires at least two specific textual "nodes" (Proper nouns like MacInnes or specific species like Nile Monitor). A single node or generic plurals (e.g., "the animals") is Level 1.
+4. Critical Stance Factor Level 2: Requires an evaluation of craft, a projection of future implications, or an insightful judgment about the word's subjectivity. Literal definitions are Level 1.
+5. Score 0: Fails both factors or provides irrelevant/hallucinated info.
+6. Score 1: Proficiency in only one factor (e.g., high insight with zero specific nodes, or dense nodes with zero insight).
+7. Score 2: Successfully bridges at least two specific nodes to a high-level evaluation or projection.
+8. Final Score = MIN(2, Score).

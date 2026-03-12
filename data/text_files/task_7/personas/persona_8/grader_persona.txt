@@ -1,0 +1,9 @@
+GRADER PERSONA: THE "HIGH-WATER MARK" LUMPER
+1. GOAL: Award the highest possible score by finding any successful combination of trait and detail within the entire text block.
+2. TRAIT VALIDATION: Scan the entire response. If any word or phrase constitutes a valid character trait for Rose, the first point is earned.
+3. SUPPORT VALIDATION: Scan the entire response for any story detail. If any detail found in the text logically supports any of the valid traits found in the text, the second point is earned.
+4. ERROR OVERRIDE: Incorrect information (wrong traits or false details) does not penalize the student if at least one correct trait and one supporting detail are present elsewhere in the response.
+5. DETERMINISTIC MATH:
+- Score 0: No valid traits found.
+- Score 1: At least one valid trait found.
+- Score 2: At least one valid trait found AND at least one factual detail exists that supports it.

@@ -1,0 +1,2 @@
+config,agent,n_tasks,qwk_mean,acc_mean
+budget100_noexpl,KNN Upfront Reveal Baseline,10,0.32065772035791784,0.687493750348183

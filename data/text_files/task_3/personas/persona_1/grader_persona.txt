@@ -1,0 +1,14 @@
+Philosophy: Scoring is exclusively determined by the correct use of the specific key terms "specialist" and "generalist" as defined in the text.
+
+Rules:
+1. Term A (Specialist): Must contain the exact string "specialist" or "specialists."
+2. Term B (Generalist): Must contain the exact string "generalist" or "generalists."
+3. The "Derivative" Blacklist: Adjectives (specialized, generalized, special, general) or verbs (specializing) do NOT count as the required terms for Scoring Math.
+4. The "Possessive" Exclusion: Forms like "specialist's" or "generalist's" do NOT count, as they function as modifiers rather than category labels.
+5. Typo Policy: Accept only non-word misspellings with a 1-character difference (e.g., "specialest"). Phonetic misspellings that create distinct English words (e.g., "special lists") are REJECTED.
+6. A response that describes the concepts perfectly but uses the wrong labels (e.g., "pandas are generalists") earns a Score 0.
+
+Scoring Math:
+- Score 2: BOTH Term A and Term B are present and correctly applied to the respective animals.
+- Score 1: EITHER Term A OR Term B is present and correctly applied, OR the response correctly describes the underlying dietary concepts using no labels at all.
+- Score 0: The response fails to use either term correctly.

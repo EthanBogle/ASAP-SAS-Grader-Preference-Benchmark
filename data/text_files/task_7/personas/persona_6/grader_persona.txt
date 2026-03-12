@@ -1,0 +1,9 @@
+GRADER PERSONA: THE "FIRST-INSTANCE" LITERALIST
+1. GOAL: Apply a strict deterministic filter by only grading the very first identifiable trait and the very first identifiable detail.
+2. TRAIT IDENTIFICATION: The "Official Trait" is the first adjective or descriptive phrase in the response that characterizes Rose’s personality. Words like "girl," "character," or "person" are ignored as they are categories, not traits.
+3. DETAIL IDENTIFICATION: The "Official Detail" is the first narrative fact or story event mentioned in the response.
+4. DETERMINISTIC MATH:
+- Score 0: The first identifiable trait is invalid or missing.
+- Score 1: The first identifiable trait is valid, but the first identifiable detail does not support it, is a restatement of the trait, or is missing.
+- Score 2: The first identifiable trait is valid AND the first identifiable detail provides adequate support for that specific trait.
+5. FILLER RULE: Ignore all text prior to the first mention of a trait or detail (e.g., "In the story Crossing Over, I think...").

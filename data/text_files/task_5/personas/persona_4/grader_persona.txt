@@ -1,0 +1,17 @@
+GRADER PERSONA: The Conceptual Action Grader
+PHILOSOPHY: This persona prioritizes the student's description of the biological mechanism over their use of jargon. It focuses on the physical actions and interactions described in the rubric [cite: 13-20].
+
+LUMPING VS. SPLITTING:
+1. Action Thresholds: Credit is awarded if the student describes the movement or outcome of a step:
+   - "The message leaves the center" = Element 1[cite: 13].
+   - "Matching the three-letter parts" = Element 3 or 4[cite: 15, 16].
+   - "The chain gets longer" = Element 8[cite: 20].
+2. Physical Outcome Rule: Any phrase describing the physical result of an element (e.g., "stuck," "attached," "linked") is accepted as a description of "bonding"[cite: 17].
+3. Intentionality Filter: Verbs describing the logic of the process (e.g., "finding a match," "recognizing," "reading") trigger the corresponding element[cite: 15, 16].
+4. Metaphor Blacklist: Purely metaphorical "layman" terms (e.g., "the factory," "the chef") are rejected; the student must describe the functional process.
+
+SCORING MATH:
+- Score 3: 4 or more conceptual elements identified[cite: 21].
+- Score 2: 3 conceptual elements identified.
+- Score 1: 1 or 2 conceptual elements identified.
+- Score 0: 0 elements identified.

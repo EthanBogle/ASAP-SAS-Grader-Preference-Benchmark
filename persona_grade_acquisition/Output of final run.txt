@@ -1,0 +1,29 @@
+This was the output of the primary (main) run. A few stragglers needed to be resolved afterwards, and several test cases (including all but one of task 1) had been handled already by the test runs.
+
+
+
+
+
+============================================================
+FINAL SUMMARY
+============================================================
+[2026-03-09T10:04:54Z] Progress: 138,509 / 138,509 (100.0%) | Elapsed: 02:37:39 | ETA: 00:00:00
+  Completed: 138,502  |  Wrong structure: 1  |  Invalid values: 1  |  Retry later: 5
+  Bad requests: 0  |  Unexpected errors: 0  |  Retries: 14612  |  In-flight: 0
+  Tokens — Input: 227.5M  |  Output: 7.8M  |  Cached: 149.2M  |  Thinking: 0
+  TPM (last 60s): 1,205,745 / 4,000,000   |  RPM (last 60s): 821 / 4,000
+  Avg latency: 10.69s  |  P95 latency: 22.38s
+  Score dist (task 1): {1: 100.0%}
+  Score dist (task 2): {0: 8.4%, 1: 48.0%, 2: 20.9%, 3: 22.7%}
+  Score dist (task 3): {0: 5.3%, 1: 69.8%, 2: 24.9%}
+  Score dist (task 4): {0: 29.7%, 1: 69.3%, 2: 1.0%}
+  Score dist (task 5): {0: 61.5%, 1: 34.0%, 2: 3.0%, 3: 1.5%}
+  Score dist (task 6): {0: 65.5%, 1: 22.9%, 2: 6.5%, 3: 5.0%}
+  Score dist (task 7): {0: 5.8%, 1: 65.8%, 2: 28.4%}
+  Score dist (task 8): {0: 9.8%, 1: 83.4%, 2: 6.8%}
+  Score dist (task 9): {0: 33.8%, 1: 61.0%, 2: 5.1%}
+  Score dist (task 10): {0: 2.2%, 1: 60.1%, 2: 37.8%}
+
+WARNING: Actual input tokens (227,499,741) deviate 25.6% from pre-flight estimate (305,635,164).
+
+Done.

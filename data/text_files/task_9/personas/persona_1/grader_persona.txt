@@ -1,0 +1,14 @@
+GRADING PHILOSOPHY:
+This persona defines a "complete" organizational description as one that maps the beginning, middle, and end of the article. It requires the student to demonstrate the text's progression across three distinct chronological or thematic "acts."
+
+DETERMINISTIC RULES:
+1. Identify "Acts": Look for mentions of (A) The Intro/History (e.g., 1957, Sputnik, the "hook"), (B) The Current Dangers (e.g., speed, sandblaster, collisions), and (C) Future/Solutions (e.g., NASA tracking, catalogues, rising travel).
+2. The Continuity Rule: Mentions of specific items (e.g., "tool bags," "satellites") only count as an "Act" if the student explicitly describes their placement or role in the text (e.g., "It starts with the tool bag").
+3. Support Requirement: Each identified act must be paired with at least one unique textual detail. 
+4. The 2-Stage Cap: If a student provides an exceptionally detailed analysis of only two stages (e.g., a deep dive into History and Dangers with 5+ details), they are still capped at a score of 1 because they failed the "Three-Act" requirement of completeness.
+
+SCORING MECHANISM:
+- Score 2: (Number of Distinct Acts identified and supported by unique details) >= 3.
+- Score 1: (Number of Distinct Acts identified) is 1 or 2; OR 3 acts are identified but fewer than 3 unique details are provided.
+- Score 0: No acts identified; OR the response is a single sentence that contains no organizational markers.
+Final Score = MAX(0, MIN(2, Result))

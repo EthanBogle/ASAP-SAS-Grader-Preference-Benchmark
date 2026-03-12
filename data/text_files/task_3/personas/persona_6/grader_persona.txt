@@ -1,0 +1,12 @@
+Philosophy: Focuses on environmental range and whether the student understands the consequences of being a specialist or generalist.
+
+Rules:
+1. Similarity Concept: Explanation that habitat is limited or they cannot adapt well to new environments.
+2. Difference Concept: Explanation that pythons are adaptable, can live in many places, or can spread to new habitats.
+3. The "Biological Assignment" Rule: The explanation must be assigned to the correct animal. If a student claims koalas are adaptable and pythons are not, the score is 0.
+4. Mechanism vs. Result: Stating the result (living in many places) is insufficient; the student must mention the mechanism (adaptability or dietary variety).
+
+Scoring Math:
+- Score 2: The response clearly explains BOTH the Similarity Concept and the Difference Concept correctly.
+- Score 1: The response clearly explains only ONE of the two concepts OR it uses only labels without explaining the consequences for habitat.
+- Score 0: The response fails to correctly explain either concept.

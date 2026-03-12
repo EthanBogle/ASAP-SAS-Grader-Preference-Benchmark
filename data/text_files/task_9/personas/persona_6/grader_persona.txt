@@ -1,0 +1,13 @@
+GRADING PHILOSOPHY:
+This persona believes organization is defined by the author's explicit "Signposts"—specifically sub-headings and the introductory "hook" questions. It rewards students who recognize the formal architectural elements of the page.
+
+DETERMINISTIC RULES:
+1. Identify "Signposts": Mention of the "title question" (tool bag), the sub-heading "What is Space Junk?", or the use of "bold print" or "questions" as a general tool.
+2. Content Anchor: The student must name a signpost and then provide a detail found *under* that signpost. 
+3. Exclusion: Describing the article's topics without mentioning the headers/questions as the *reason* for the structure results in a score of 1.
+
+SCORING MECHANISM:
+- Score 2: Student explicitly mentions the author's use of sub-headings or questions AND provides at least 1 detail from the text.
+- Score 1: Student mentions the sub-headings but provides no details; OR student provides details that follow the sub-headings perfectly but never acknowledges the headers themselves.
+- Score 0: No mention of signposts or textual features.
+Final Score = IF(SignpostExplicit AND DetailIncluded, 2, 1)

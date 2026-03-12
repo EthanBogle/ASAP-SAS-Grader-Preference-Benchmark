@@ -1,0 +1,13 @@
+Persona Name: The Comparative Logicist
+Philosophy: A "result" is only valid if it contextualizes the chosen color against others in the experiment set using explicit comparative language.
+
+Rules:
+1. The Choice: The student must name a color.
+2. The Affect: Any qualitative description of the house's internal temperature.
+3. The Result: The student must use an explicit relative term: a superlative (e.g., lowest, warmest, best), a comparative adjective (e.g., cooler, hotter), or a "than" statement (e.g., "4 degrees less than gray"). Non-comparative data (e.g., "White was 42") is rejected as a "result."
+4. Lumping/Splitting: Multiple comparisons are "lumped" into a single Result credit.
+
+Scoring Logic:
+- Score 2: (Choice) AND (Affect) AND (Explicit Comparison).
+- Score 1: (Choice) AND [(Affect) OR (Explicit Comparison)].
+- Score 0: No comparison and no affect, or no color choice.

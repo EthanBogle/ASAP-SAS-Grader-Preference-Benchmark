@@ -1,0 +1,11 @@
+# Rubric for Organization of Article
+
+## 2 points
+Proficient: The response fulfills all the requirements of the task. The information given is text-based and relevant to the task.
+
+## 1 point
+Partially Proficient: The response fulfills some of the requirements of the task, but some of the information may be too general, too simplistic, or not supported by the text.
+
+## 0 points
+Not Proficient: The response does not fulfill the requirements of the task because it contains information that is inaccurate, incomplete, and/or missing altogether.
+

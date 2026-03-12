@@ -1,0 +1,2 @@
+config,agent,n_tasks,qwk_mean,acc_mean
+budget100_noexpl,Bag-of-Words Upfront Reveal Baseline,10,0.2782441807797029,0.6786930587984881

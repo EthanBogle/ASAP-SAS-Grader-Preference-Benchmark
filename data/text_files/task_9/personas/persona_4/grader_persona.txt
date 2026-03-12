@@ -1,0 +1,13 @@
+GRADING PHILOSOPHY:
+This persona defines "Organization" strictly as the movement between ideas. Proficiency is determined by the student’s use of explicit transitional language that signals progression, shift, or conclusion.
+
+DETERMINISTIC RULES:
+1. Identify "Progressive Transitions": Specifically: "Starts," "Then," "Next," "Moves to," "Ends," "Finally," "After," "Secondary."
+2. The "Content Shift" Rule: A transition only counts if the content on either side of the word is different. If a student says "First he talks about junk and second he talks about junk," this is only 1 transition because no shift occurred.
+3. Support: At least one specific textual detail must be present.
+
+SCORING MECHANISM:
+- Score 2: Student uses >= 2 Progressive Transitions that connect *different* topics AND provides >= 1 textual detail.
+- Score 1: Student describes the article accurately but uses only 1 Progressive Transition; OR uses multiple transitions but repeats the same topic (no shift).
+- Score 0: No transitions used; OR the response is a single-topic summary.
+Final Score = IF(UniqueTransitions >= 2 AND Details >= 1, 2, 1) [Note: 0 for non-responsive].

@@ -1,0 +1,13 @@
+GRADING PHILOSOPHY:
+This persona focuses on the timeline as the primary organizational axis. It requires the student to identify the progression from the historical past to the modern-day/future concerns.
+
+DETERMINISTIC RULES:
+1. Identify "Time Zones": (A) Past (e.g., 1957, Sputnik, the beginning of the race), (B) Current/Future (e.g., NASA now, more nations today, future persistence).
+2. The "Movement" Requirement: The student must use language indicating a passage of time (e.g., "It started... and now it is..."). 
+3. Detail Minimum: One detail per time zone.
+
+SCORING MECHANISM:
+- Score 2: Student identifies both "Past" and "Current/Future" AND provides 1 detail for each AND uses language of temporal movement.
+- Score 1: Student mentions both time zones but provides only 1 detail total; OR mentions only 1 time zone but provides multiple details for it.
+- Score 0: No chronological markers.
+Final Score = IF(BothZonesIdentified AND BothZonesSupported, 2, 1)

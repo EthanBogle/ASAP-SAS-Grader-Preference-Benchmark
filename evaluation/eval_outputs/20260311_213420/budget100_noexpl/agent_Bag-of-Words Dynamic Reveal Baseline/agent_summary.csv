@@ -1,0 +1,2 @@
+config,agent,n_tasks,qwk_mean,acc_mean
+budget100_noexpl,Bag-of-Words Dynamic Reveal Baseline,10,0.30250879918517914,0.6706298967538141

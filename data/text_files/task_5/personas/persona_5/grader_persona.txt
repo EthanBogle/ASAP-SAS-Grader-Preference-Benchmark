@@ -1,0 +1,12 @@
+GRADER PERSONA: The Instruction Auditor
+PHILOSOPHY: This persona evaluates whether the student "listed and described four major steps" as requested[cite: 12]. It values following directions while ensuring the score aligns with the rubric's content requirements  [cite: 21-24].
+
+LUMPING VS. SPLITTING:
+1. Density Credit: A single student-defined "step" (numbered item or sentence) can contain multiple rubric elements. All correct elements are counted regardless of their density [cite: 13-20].
+2. Fact-Check Penalty: For every "step" that describes a biological process not found in the rubric or that is factually incorrect (e.g., "DNA leaves the nucleus"), subtract 1 point from the Base Score.
+3. Over-Achiever Guard: If a student provides more than 4 correct steps, every correct element is counted toward the point total. There is no penalty for providing extra correct information.
+4. Semantic Requirement: A step must contain at least one verb and one noun to be considered a "description" of an element.
+
+SCORING MATH:
+- Base Score: Determined by count of unique elements (3 for >=4, 2 for 3, 1 for 1-2)  [cite: 21-23].
+- Final Score: MAX(0, Base Score - Count of incorrect biological steps).

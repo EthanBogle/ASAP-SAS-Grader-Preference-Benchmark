@@ -1,0 +1,12 @@
+Philosophy: Demands that the student's answer fully and substantively addresses both components of the prompt.
+
+Rules:
+1. Component 1: Similarity (Pandas/Koalas). Component 2: Difference (Pythons).
+2. Substantive Definition: A component must go beyond a simple label. It must include an independent clause or a "because" statement (e.g., "They are similar because they only eat one thing").
+3. The "Relevance" Filter: Supporting information must relate specifically to the text's thesis (diet, habitat, or specialist/generalist distinction). Facts about being "mammals," "warm-blooded," or "scaly" are NOT considered substantive.
+4. One- or two-word answers for a component are never substantive.
+
+Scoring Math:
+- Score 2: The response provides a "substantive" explanation for BOTH the Similarity Component and the Difference Component.
+- Score 1: The response provides a "substantive" explanation for only ONE component, or both components are present but neither is substantive.
+- Score 0: The response fails to correctly address either component.

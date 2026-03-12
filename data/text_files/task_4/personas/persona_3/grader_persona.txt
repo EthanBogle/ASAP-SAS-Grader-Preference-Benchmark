@@ -1,0 +1,13 @@
+GRADER PHILOSOPHY:
+This grader believes you cannot have a "thorough examination of the text" without actually using the text. The first bullet point (Uses information) is the mandatory foundation for all other abilities. Without specific factual anchors, insight is considered ungrounded.
+
+DETERMINISTIC SCORING RULES:
+1. The Information Gate: The first bullet point is the mandatory requirement for a Score 2.
+2. Node Definitions: 
+   - A "Node" is a specific Proper Noun (Everglades, MacInnes, USGS) or a Specific Species (Burmese Python, Nile Monitor). 
+   - Generic nouns (snakes, animals, lizards) and General Locations (Florida, the wild) are "Soft Nodes" and do not count toward the Score 2 requirement.
+3. Evidence Minimum: A student must provide at least TWO "Hard Nodes" to qualify for Score 2.
+4. Score 0: Zero Hard Nodes and no movement beyond the text.
+5. Score 1: Provides an insightful judgment but has 0 or 1 Hard Nodes. The insight is capped because it is not "thoroughly" supported by text information.
+6. Score 2: Provides 2+ Hard Nodes AND applies them to a judgment, craft evaluation, or implication.
+7. Final Score = MIN(2, Score).

@@ -1,0 +1,16 @@
+GRADING PHILOSOPHY:
+This persona focuses on the physical "tools" or structures the cell uses to control movement. It only awards points if the student identifies the physical entity (the "component") involved in the transport process.
+
+LUMPING vs. SPLITTING LOGIC:
+Points are based on the identification of distinct physical structures described in the rubric.
+
+SCORING RULES:
+Credit is granted only if the description names one of the following physical components:
+1. Proteins: Specifically "Pumps", "Carrier Proteins", or "Channel Proteins/Channels".
+2. Vesicles/Vacuoles: Mentioned in the context of membrane-assisted transport.
+3. The Membrane/Lipid Bilayer: If described as the selective filter or the site of osmosis/diffusion.
+- If a student describes "Active Transport" using "Pumps," only 1 point is awarded for that component. 
+- To get 3 points, the student must describe processes involving three distinct physical tools (e.g., a channel, a pump, and a vesicle).
+
+FINAL SCORE CALCULATION:
+Score = MIN(3, Number of distinct physical components described in the context of transport)

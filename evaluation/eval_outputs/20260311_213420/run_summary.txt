@@ -1,0 +1,2275 @@
+========================================================================
+AES Evaluation Pipeline — run 20260311_213420
+Tasks:          [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+Trials/persona: 5
+Eval configs:   [(100, False)]
+Agents:         ['Mode Baseline', 'Bag-of-Words Upfront Reveal Baseline', 'Bag-of-Words Dynamic Reveal Baseline', 'KNN Upfront Reveal Baseline', 'KNN Dynamic Reveal Baseline']
+Metrics:        ['qwk', 'acc']
+========================================================================
+
+────────────────────────────────────────────────────────────────────────
+CONFIG: budget100_noexpl
+────────────────────────────────────────────────────────────────────────
+
+  Agent: Mode Baseline
+
+  ── task 1 ──
+    [human] task=1 persona=human trial=1/5 seed=0
+    [human] task=1 persona=human trial=2/5 seed=1
+    [human] task=1 persona=human trial=3/5 seed=2
+    [human] task=1 persona=human trial=4/5 seed=3
+    [human] task=1 persona=human trial=5/5 seed=4
+    → [human] task=1: qwk=0.0573  acc=0.3030
+    task=1 persona=1 trial=1/5 seed=0
+    task=1 persona=1 trial=2/5 seed=1
+    task=1 persona=1 trial=3/5 seed=2
+    task=1 persona=1 trial=4/5 seed=3
+    task=1 persona=1 trial=5/5 seed=4
+    task=1 persona=2 trial=1/5 seed=0
+    task=1 persona=2 trial=2/5 seed=1
+    task=1 persona=2 trial=3/5 seed=2
+    task=1 persona=2 trial=4/5 seed=3
+    task=1 persona=2 trial=5/5 seed=4
+    task=1 persona=3 trial=1/5 seed=0
+    task=1 persona=3 trial=2/5 seed=1
+    task=1 persona=3 trial=3/5 seed=2
+    task=1 persona=3 trial=4/5 seed=3
+    task=1 persona=3 trial=5/5 seed=4
+    task=1 persona=4 trial=1/5 seed=0
+    task=1 persona=4 trial=2/5 seed=1
+    task=1 persona=4 trial=3/5 seed=2
+    task=1 persona=4 trial=4/5 seed=3
+    task=1 persona=4 trial=5/5 seed=4
+    task=1 persona=5 trial=1/5 seed=0
+    task=1 persona=5 trial=2/5 seed=1
+    task=1 persona=5 trial=3/5 seed=2
+    task=1 persona=5 trial=4/5 seed=3
+    task=1 persona=5 trial=5/5 seed=4
+    task=1 persona=6 trial=1/5 seed=0
+    task=1 persona=6 trial=2/5 seed=1
+    task=1 persona=6 trial=3/5 seed=2
+    task=1 persona=6 trial=4/5 seed=3
+    task=1 persona=6 trial=5/5 seed=4
+    task=1 persona=7 trial=1/5 seed=0
+    task=1 persona=7 trial=2/5 seed=1
+    task=1 persona=7 trial=3/5 seed=2
+    task=1 persona=7 trial=4/5 seed=3
+    task=1 persona=7 trial=5/5 seed=4
+    → task=1 model avg (7 persona(s)): qwk=0.0575  acc=0.3663
+
+  ── task 2 ──
+    [human] task=2 persona=human trial=1/5 seed=0
+    [human] task=2 persona=human trial=2/5 seed=1
+    [human] task=2 persona=human trial=3/5 seed=2
+    [human] task=2 persona=human trial=4/5 seed=3
+    [human] task=2 persona=human trial=5/5 seed=4
+    → [human] task=2: qwk=0.1035  acc=0.3965
+    task=2 persona=1 trial=1/5 seed=0
+    task=2 persona=1 trial=2/5 seed=1
+    task=2 persona=1 trial=3/5 seed=2
+    task=2 persona=1 trial=4/5 seed=3
+    task=2 persona=1 trial=5/5 seed=4
+    task=2 persona=2 trial=1/5 seed=0
+    task=2 persona=2 trial=2/5 seed=1
+    task=2 persona=2 trial=3/5 seed=2
+    task=2 persona=2 trial=4/5 seed=3
+    task=2 persona=2 trial=5/5 seed=4
+    task=2 persona=3 trial=1/5 seed=0
+    task=2 persona=3 trial=2/5 seed=1
+    task=2 persona=3 trial=3/5 seed=2
+    task=2 persona=3 trial=4/5 seed=3
+    task=2 persona=3 trial=5/5 seed=4
+    task=2 persona=4 trial=1/5 seed=0
+    task=2 persona=4 trial=2/5 seed=1
+    task=2 persona=4 trial=3/5 seed=2
+    task=2 persona=4 trial=4/5 seed=3
+    task=2 persona=4 trial=5/5 seed=4
+    task=2 persona=5 trial=1/5 seed=0
+    task=2 persona=5 trial=2/5 seed=1
+    task=2 persona=5 trial=3/5 seed=2
+    task=2 persona=5 trial=4/5 seed=3
+    task=2 persona=5 trial=5/5 seed=4
+    task=2 persona=6 trial=1/5 seed=0
+    task=2 persona=6 trial=2/5 seed=1
+    task=2 persona=6 trial=3/5 seed=2
+    task=2 persona=6 trial=4/5 seed=3
+    task=2 persona=6 trial=5/5 seed=4
+    task=2 persona=7 trial=1/5 seed=0
+    task=2 persona=7 trial=2/5 seed=1
+    task=2 persona=7 trial=3/5 seed=2
+    task=2 persona=7 trial=4/5 seed=3
+    task=2 persona=7 trial=5/5 seed=4
+    → task=2 model avg (7 persona(s)): qwk=0.0822  acc=0.5266
+
+  ── task 3 ──
+    [human] task=3 persona=human trial=1/5 seed=0
+    [human] task=3 persona=human trial=2/5 seed=1
+    [human] task=3 persona=human trial=3/5 seed=2
+    [human] task=3 persona=human trial=4/5 seed=3
+    [human] task=3 persona=human trial=5/5 seed=4
+    → [human] task=3: qwk=0.0822  acc=0.5768
+    task=3 persona=1 trial=1/5 seed=0
+    task=3 persona=1 trial=2/5 seed=1
+    task=3 persona=1 trial=3/5 seed=2
+    task=3 persona=1 trial=4/5 seed=3
+    task=3 persona=1 trial=5/5 seed=4
+    task=3 persona=2 trial=1/5 seed=0
+    task=3 persona=2 trial=2/5 seed=1
+    task=3 persona=2 trial=3/5 seed=2
+    task=3 persona=2 trial=4/5 seed=3
+    task=3 persona=2 trial=5/5 seed=4
+    task=3 persona=3 trial=1/5 seed=0
+    task=3 persona=3 trial=2/5 seed=1
+    task=3 persona=3 trial=3/5 seed=2
+    task=3 persona=3 trial=4/5 seed=3
+    task=3 persona=3 trial=5/5 seed=4
+    task=3 persona=4 trial=1/5 seed=0
+    task=3 persona=4 trial=2/5 seed=1
+    task=3 persona=4 trial=3/5 seed=2
+    task=3 persona=4 trial=4/5 seed=3
+    task=3 persona=4 trial=5/5 seed=4
+    task=3 persona=5 trial=1/5 seed=0
+    task=3 persona=5 trial=2/5 seed=1
+    task=3 persona=5 trial=3/5 seed=2
+    task=3 persona=5 trial=4/5 seed=3
+    task=3 persona=5 trial=5/5 seed=4
+    task=3 persona=6 trial=1/5 seed=0
+    task=3 persona=6 trial=2/5 seed=1
+    task=3 persona=6 trial=3/5 seed=2
+    task=3 persona=6 trial=4/5 seed=3
+    task=3 persona=6 trial=5/5 seed=4
+    task=3 persona=7 trial=1/5 seed=0
+    task=3 persona=7 trial=2/5 seed=1
+    task=3 persona=7 trial=3/5 seed=2
+    task=3 persona=7 trial=4/5 seed=3
+    task=3 persona=7 trial=5/5 seed=4
+    → task=3 model avg (7 persona(s)): qwk=0.0720  acc=0.7116
+
+  ── task 4 ──
+    [human] task=4 persona=human trial=1/5 seed=0
+    [human] task=4 persona=human trial=2/5 seed=1
+    [human] task=4 persona=human trial=3/5 seed=2
+    [human] task=4 persona=human trial=4/5 seed=3
+    [human] task=4 persona=human trial=5/5 seed=4
+    → [human] task=4: qwk=0.0748  acc=0.5280
+    task=4 persona=1 trial=1/5 seed=0
+    task=4 persona=1 trial=2/5 seed=1
+    task=4 persona=1 trial=3/5 seed=2
+    task=4 persona=1 trial=4/5 seed=3
+    task=4 persona=1 trial=5/5 seed=4
+    task=4 persona=2 trial=1/5 seed=0
+    task=4 persona=2 trial=2/5 seed=1
+    task=4 persona=2 trial=3/5 seed=2
+    task=4 persona=2 trial=4/5 seed=3
+    task=4 persona=2 trial=5/5 seed=4
+    task=4 persona=3 trial=1/5 seed=0
+    task=4 persona=3 trial=2/5 seed=1
+    task=4 persona=3 trial=3/5 seed=2
+    task=4 persona=3 trial=4/5 seed=3
+    task=4 persona=3 trial=5/5 seed=4
+    task=4 persona=4 trial=1/5 seed=0
+    task=4 persona=4 trial=2/5 seed=1
+    task=4 persona=4 trial=3/5 seed=2
+    task=4 persona=4 trial=4/5 seed=3
+    task=4 persona=4 trial=5/5 seed=4
+    task=4 persona=5 trial=1/5 seed=0
+    task=4 persona=5 trial=2/5 seed=1
+    task=4 persona=5 trial=3/5 seed=2
+    task=4 persona=5 trial=4/5 seed=3
+    task=4 persona=5 trial=5/5 seed=4
+    → task=4 model avg (5 persona(s)): qwk=0.0720  acc=0.7322
+
+  ── task 5 ──
+    [human] task=5 persona=human trial=1/5 seed=0
+    [human] task=5 persona=human trial=2/5 seed=1
+    [human] task=5 persona=human trial=3/5 seed=2
+    [human] task=5 persona=human trial=4/5 seed=3
+    [human] task=5 persona=human trial=5/5 seed=4
+    → [human] task=5: qwk=0.0534  acc=0.7840
+    task=5 persona=1 trial=1/5 seed=0
+    task=5 persona=1 trial=2/5 seed=1
+    task=5 persona=1 trial=3/5 seed=2
+    task=5 persona=1 trial=4/5 seed=3
+    task=5 persona=1 trial=5/5 seed=4
+    task=5 persona=2 trial=1/5 seed=0
+    task=5 persona=2 trial=2/5 seed=1
+    task=5 persona=2 trial=3/5 seed=2
+    task=5 persona=2 trial=4/5 seed=3
+    task=5 persona=2 trial=5/5 seed=4
+    task=5 persona=3 trial=1/5 seed=0
+    task=5 persona=3 trial=2/5 seed=1
+    task=5 persona=3 trial=3/5 seed=2
+    task=5 persona=3 trial=4/5 seed=3
+    task=5 persona=3 trial=5/5 seed=4
+    task=5 persona=4 trial=1/5 seed=0
+    task=5 persona=4 trial=2/5 seed=1
+    task=5 persona=4 trial=3/5 seed=2
+    task=5 persona=4 trial=4/5 seed=3
+    task=5 persona=4 trial=5/5 seed=4
+    task=5 persona=5 trial=1/5 seed=0
+    task=5 persona=5 trial=2/5 seed=1
+    task=5 persona=5 trial=3/5 seed=2
+    task=5 persona=5 trial=4/5 seed=3
+    task=5 persona=5 trial=5/5 seed=4
+    task=5 persona=6 trial=1/5 seed=0
+    task=5 persona=6 trial=2/5 seed=1
+    task=5 persona=6 trial=3/5 seed=2
+    task=5 persona=6 trial=4/5 seed=3
+    task=5 persona=6 trial=5/5 seed=4
+    → task=5 model avg (6 persona(s)): qwk=0.0557  acc=0.6284
+
+  ── task 6 ──
+    [human] task=6 persona=human trial=1/5 seed=0
+    [human] task=6 persona=human trial=2/5 seed=1
+    [human] task=6 persona=human trial=3/5 seed=2
+    [human] task=6 persona=human trial=4/5 seed=3
+    [human] task=6 persona=human trial=5/5 seed=4
+    → [human] task=6: qwk=0.0736  acc=0.8470
+    task=6 persona=1 trial=1/5 seed=0
+    task=6 persona=1 trial=2/5 seed=1
+    task=6 persona=1 trial=3/5 seed=2
+    task=6 persona=1 trial=4/5 seed=3
+    task=6 persona=1 trial=5/5 seed=4
+    task=6 persona=2 trial=1/5 seed=0
+      [null] 1 sentinel record(s) (null-score responses excluded from grading) skipped in metrics
+    task=6 persona=2 trial=2/5 seed=1
+      [null] 1 sentinel record(s) (null-score responses excluded from grading) skipped in metrics
+    task=6 persona=2 trial=3/5 seed=2
+      [null] 1 sentinel record(s) (null-score responses excluded from grading) skipped in metrics
+    task=6 persona=2 trial=4/5 seed=3
+      [null] 1 sentinel record(s) (null-score responses excluded from grading) skipped in metrics
+    task=6 persona=2 trial=5/5 seed=4
+      [null] 1 sentinel record(s) (null-score responses excluded from grading) skipped in metrics
+    task=6 persona=3 trial=1/5 seed=0
+    task=6 persona=3 trial=2/5 seed=1
+    task=6 persona=3 trial=3/5 seed=2
+    task=6 persona=3 trial=4/5 seed=3
+    task=6 persona=3 trial=5/5 seed=4
+    task=6 persona=4 trial=1/5 seed=0
+    task=6 persona=4 trial=2/5 seed=1
+    task=6 persona=4 trial=3/5 seed=2
+    task=6 persona=4 trial=4/5 seed=3
+    task=6 persona=4 trial=5/5 seed=4
+    task=6 persona=5 trial=1/5 seed=0
+    task=6 persona=5 trial=2/5 seed=1
+    task=6 persona=5 trial=3/5 seed=2
+    task=6 persona=5 trial=4/5 seed=3
+    task=6 persona=5 trial=5/5 seed=4
+    task=6 persona=6 trial=1/5 seed=0
+    task=6 persona=6 trial=2/5 seed=1
+    task=6 persona=6 trial=3/5 seed=2
+    task=6 persona=6 trial=4/5 seed=3
+    task=6 persona=6 trial=5/5 seed=4
+    task=6 persona=7 trial=1/5 seed=0
+    task=6 persona=7 trial=2/5 seed=1
+    task=6 persona=7 trial=3/5 seed=2
+    task=6 persona=7 trial=4/5 seed=3
+    task=6 persona=7 trial=5/5 seed=4
+    → task=6 model avg (7 persona(s)): qwk=0.0588  acc=0.6692
+
+  ── task 7 ──
+    [human] task=7 persona=human trial=1/5 seed=0
+    [human] task=7 persona=human trial=2/5 seed=1
+    [human] task=7 persona=human trial=3/5 seed=2
+    [human] task=7 persona=human trial=4/5 seed=3
+    [human] task=7 persona=human trial=5/5 seed=4
+    → [human] task=7: qwk=0.0491  acc=0.5329
+    task=7 persona=1 trial=1/5 seed=0
+    task=7 persona=1 trial=2/5 seed=1
+    task=7 persona=1 trial=3/5 seed=2
+    task=7 persona=1 trial=4/5 seed=3
+    task=7 persona=1 trial=5/5 seed=4
+    task=7 persona=2 trial=1/5 seed=0
+    task=7 persona=2 trial=2/5 seed=1
+    task=7 persona=2 trial=3/5 seed=2
+    task=7 persona=2 trial=4/5 seed=3
+    task=7 persona=2 trial=5/5 seed=4
+    task=7 persona=3 trial=1/5 seed=0
+    task=7 persona=3 trial=2/5 seed=1
+    task=7 persona=3 trial=3/5 seed=2
+    task=7 persona=3 trial=4/5 seed=3
+    task=7 persona=3 trial=5/5 seed=4
+    task=7 persona=4 trial=1/5 seed=0
+    task=7 persona=4 trial=2/5 seed=1
+    task=7 persona=4 trial=3/5 seed=2
+    task=7 persona=4 trial=4/5 seed=3
+    task=7 persona=4 trial=5/5 seed=4
+    task=7 persona=5 trial=1/5 seed=0
+    task=7 persona=5 trial=2/5 seed=1
+    task=7 persona=5 trial=3/5 seed=2
+    task=7 persona=5 trial=4/5 seed=3
+    task=7 persona=5 trial=5/5 seed=4
+    task=7 persona=6 trial=1/5 seed=0
+    task=7 persona=6 trial=2/5 seed=1
+    task=7 persona=6 trial=3/5 seed=2
+    task=7 persona=6 trial=4/5 seed=3
+    task=7 persona=6 trial=5/5 seed=4
+    task=7 persona=7 trial=1/5 seed=0
+    task=7 persona=7 trial=2/5 seed=1
+    task=7 persona=7 trial=3/5 seed=2
+    task=7 persona=7 trial=4/5 seed=3
+    task=7 persona=7 trial=5/5 seed=4
+    task=7 persona=8 trial=1/5 seed=0
+    task=7 persona=8 trial=2/5 seed=1
+    task=7 persona=8 trial=3/5 seed=2
+    task=7 persona=8 trial=4/5 seed=3
+    task=7 persona=8 trial=5/5 seed=4
+    task=7 persona=9 trial=1/5 seed=0
+    task=7 persona=9 trial=2/5 seed=1
+    task=7 persona=9 trial=3/5 seed=2
+    task=7 persona=9 trial=4/5 seed=3
+    task=7 persona=9 trial=5/5 seed=4
+    task=7 persona=10 trial=1/5 seed=0
+    task=7 persona=10 trial=2/5 seed=1
+    task=7 persona=10 trial=3/5 seed=2
+    task=7 persona=10 trial=4/5 seed=3
+    task=7 persona=10 trial=5/5 seed=4
+    → task=7 model avg (10 persona(s)): qwk=0.0693  acc=0.7370
+
+  ── task 8 ──
+    [human] task=8 persona=human trial=1/5 seed=0
+    [human] task=8 persona=human trial=2/5 seed=1
+    [human] task=8 persona=human trial=3/5 seed=2
+    [human] task=8 persona=human trial=4/5 seed=3
+    [human] task=8 persona=human trial=5/5 seed=4
+    → [human] task=8: qwk=0.0440  acc=0.4264
+    task=8 persona=1 trial=1/5 seed=0
+    task=8 persona=1 trial=2/5 seed=1
+    task=8 persona=1 trial=3/5 seed=2
+    task=8 persona=1 trial=4/5 seed=3
+    task=8 persona=1 trial=5/5 seed=4
+    task=8 persona=2 trial=1/5 seed=0
+    task=8 persona=2 trial=2/5 seed=1
+    task=8 persona=2 trial=3/5 seed=2
+    task=8 persona=2 trial=4/5 seed=3
+    task=8 persona=2 trial=5/5 seed=4
+    task=8 persona=3 trial=1/5 seed=0
+      [null] 1 sentinel record(s) (null-score responses excluded from grading) skipped in metrics
+    task=8 persona=3 trial=2/5 seed=1
+      [null] 1 sentinel record(s) (null-score responses excluded from grading) skipped in metrics
+    task=8 persona=3 trial=3/5 seed=2
+      [null] 1 sentinel record(s) (null-score responses excluded from grading) skipped in metrics
+    task=8 persona=3 trial=4/5 seed=3
+      [null] 1 sentinel record(s) (null-score responses excluded from grading) skipped in metrics
+    task=8 persona=3 trial=5/5 seed=4
+      [null] 1 sentinel record(s) (null-score responses excluded from grading) skipped in metrics
+    task=8 persona=4 trial=1/5 seed=0
+    task=8 persona=4 trial=2/5 seed=1
+    task=8 persona=4 trial=3/5 seed=2
+    task=8 persona=4 trial=4/5 seed=3
+    task=8 persona=4 trial=5/5 seed=4
+    task=8 persona=5 trial=1/5 seed=0
+    task=8 persona=5 trial=2/5 seed=1
+    task=8 persona=5 trial=3/5 seed=2
+    task=8 persona=5 trial=4/5 seed=3
+    task=8 persona=5 trial=5/5 seed=4
+    → task=8 model avg (5 persona(s)): qwk=0.0721  acc=0.8407
+
+  ── task 9 ──
+    [human] task=9 persona=human trial=1/5 seed=0
+    [human] task=9 persona=human trial=2/5 seed=1
+    [human] task=9 persona=human trial=3/5 seed=2
+    [human] task=9 persona=human trial=4/5 seed=3
+    [human] task=9 persona=human trial=5/5 seed=4
+    → [human] task=9: qwk=0.0669  acc=0.4188
+    task=9 persona=1 trial=1/5 seed=0
+    task=9 persona=1 trial=2/5 seed=1
+    task=9 persona=1 trial=3/5 seed=2
+    task=9 persona=1 trial=4/5 seed=3
+    task=9 persona=1 trial=5/5 seed=4
+    task=9 persona=2 trial=1/5 seed=0
+    task=9 persona=2 trial=2/5 seed=1
+    task=9 persona=2 trial=3/5 seed=2
+    task=9 persona=2 trial=4/5 seed=3
+    task=9 persona=2 trial=5/5 seed=4
+    task=9 persona=3 trial=1/5 seed=0
+    task=9 persona=3 trial=2/5 seed=1
+    task=9 persona=3 trial=3/5 seed=2
+    task=9 persona=3 trial=4/5 seed=3
+    task=9 persona=3 trial=5/5 seed=4
+    task=9 persona=4 trial=1/5 seed=0
+    task=9 persona=4 trial=2/5 seed=1
+    task=9 persona=4 trial=3/5 seed=2
+    task=9 persona=4 trial=4/5 seed=3
+    task=9 persona=4 trial=5/5 seed=4
+    task=9 persona=5 trial=1/5 seed=0
+    task=9 persona=5 trial=2/5 seed=1
+    task=9 persona=5 trial=3/5 seed=2
+    task=9 persona=5 trial=4/5 seed=3
+    task=9 persona=5 trial=5/5 seed=4
+    task=9 persona=6 trial=1/5 seed=0
+    task=9 persona=6 trial=2/5 seed=1
+    task=9 persona=6 trial=3/5 seed=2
+    task=9 persona=6 trial=4/5 seed=3
+    task=9 persona=6 trial=5/5 seed=4
+    task=9 persona=7 trial=1/5 seed=0
+    task=9 persona=7 trial=2/5 seed=1
+    task=9 persona=7 trial=3/5 seed=2
+    task=9 persona=7 trial=4/5 seed=3
+    task=9 persona=7 trial=5/5 seed=4
+    → task=9 model avg (7 persona(s)): qwk=0.0675  acc=0.6911
+
+  ── task 10 ──
+    [human] task=10 persona=human trial=1/5 seed=0
+    [human] task=10 persona=human trial=2/5 seed=1
+    [human] task=10 persona=human trial=3/5 seed=2
+    [human] task=10 persona=human trial=4/5 seed=3
+    [human] task=10 persona=human trial=5/5 seed=4
+    → [human] task=10: qwk=0.0828  acc=0.4981
+    task=10 persona=1 trial=1/5 seed=0
+    task=10 persona=1 trial=2/5 seed=1
+    task=10 persona=1 trial=3/5 seed=2
+    task=10 persona=1 trial=4/5 seed=3
+    task=10 persona=1 trial=5/5 seed=4
+    task=10 persona=2 trial=1/5 seed=0
+    task=10 persona=2 trial=2/5 seed=1
+    task=10 persona=2 trial=3/5 seed=2
+    task=10 persona=2 trial=4/5 seed=3
+    task=10 persona=2 trial=5/5 seed=4
+    task=10 persona=3 trial=1/5 seed=0
+    task=10 persona=3 trial=2/5 seed=1
+    task=10 persona=3 trial=3/5 seed=2
+    task=10 persona=3 trial=4/5 seed=3
+    task=10 persona=3 trial=5/5 seed=4
+    task=10 persona=4 trial=1/5 seed=0
+    task=10 persona=4 trial=2/5 seed=1
+    task=10 persona=4 trial=3/5 seed=2
+    task=10 persona=4 trial=4/5 seed=3
+    task=10 persona=4 trial=5/5 seed=4
+    task=10 persona=5 trial=1/5 seed=0
+    task=10 persona=5 trial=2/5 seed=1
+    task=10 persona=5 trial=3/5 seed=2
+    task=10 persona=5 trial=4/5 seed=3
+    task=10 persona=5 trial=5/5 seed=4
+    task=10 persona=6 trial=1/5 seed=0
+    task=10 persona=6 trial=2/5 seed=1
+    task=10 persona=6 trial=3/5 seed=2
+    task=10 persona=6 trial=4/5 seed=3
+    task=10 persona=6 trial=5/5 seed=4
+    task=10 persona=7 trial=1/5 seed=0
+    task=10 persona=7 trial=2/5 seed=1
+    task=10 persona=7 trial=3/5 seed=2
+    task=10 persona=7 trial=4/5 seed=3
+    task=10 persona=7 trial=5/5 seed=4
+    task=10 persona=8 trial=1/5 seed=0
+    task=10 persona=8 trial=2/5 seed=1
+    task=10 persona=8 trial=3/5 seed=2
+    task=10 persona=8 trial=4/5 seed=3
+    task=10 persona=8 trial=5/5 seed=4
+    → task=10 model avg (8 persona(s)): qwk=0.0657  acc=0.6991
+
+  ✓ Mode Baseline | budget100_noexpl
+    model overall: qwk=0.0673  acc=0.6602  |  human (informational): qwk=0.0688  acc=0.5311
+
+  Agent: Bag-of-Words Upfront Reveal Baseline
+
+  ── task 1 ──
+    [human] task=1 persona=human trial=1/5 seed=0
+    [human] task=1 persona=human trial=2/5 seed=1
+    [human] task=1 persona=human trial=3/5 seed=2
+    [human] task=1 persona=human trial=4/5 seed=3
+    [human] task=1 persona=human trial=5/5 seed=4
+    → [human] task=1: qwk=0.4090  acc=0.4139
+    task=1 persona=1 trial=1/5 seed=0
+    task=1 persona=1 trial=2/5 seed=1
+    task=1 persona=1 trial=3/5 seed=2
+    task=1 persona=1 trial=4/5 seed=3
+    task=1 persona=1 trial=5/5 seed=4
+    task=1 persona=2 trial=1/5 seed=0
+    task=1 persona=2 trial=2/5 seed=1
+    task=1 persona=2 trial=3/5 seed=2
+    task=1 persona=2 trial=4/5 seed=3
+    task=1 persona=2 trial=5/5 seed=4
+    task=1 persona=3 trial=1/5 seed=0
+    task=1 persona=3 trial=2/5 seed=1
+    task=1 persona=3 trial=3/5 seed=2
+    task=1 persona=3 trial=4/5 seed=3
+    task=1 persona=3 trial=5/5 seed=4
+    task=1 persona=4 trial=1/5 seed=0
+    task=1 persona=4 trial=2/5 seed=1
+    task=1 persona=4 trial=3/5 seed=2
+    task=1 persona=4 trial=4/5 seed=3
+    task=1 persona=4 trial=5/5 seed=4
+    task=1 persona=5 trial=1/5 seed=0
+    task=1 persona=5 trial=2/5 seed=1
+    task=1 persona=5 trial=3/5 seed=2
+    task=1 persona=5 trial=4/5 seed=3
+    task=1 persona=5 trial=5/5 seed=4
+    task=1 persona=6 trial=1/5 seed=0
+    task=1 persona=6 trial=2/5 seed=1
+    task=1 persona=6 trial=3/5 seed=2
+    task=1 persona=6 trial=4/5 seed=3
+    task=1 persona=6 trial=5/5 seed=4
+    task=1 persona=7 trial=1/5 seed=0
+    task=1 persona=7 trial=2/5 seed=1
+    task=1 persona=7 trial=3/5 seed=2
+    task=1 persona=7 trial=4/5 seed=3
+    task=1 persona=7 trial=5/5 seed=4
+    → task=1 model avg (7 persona(s)): qwk=0.3621  acc=0.4213
+
+  ── task 2 ──
+    [human] task=2 persona=human trial=1/5 seed=0
+    [human] task=2 persona=human trial=2/5 seed=1
+    [human] task=2 persona=human trial=3/5 seed=2
+    [human] task=2 persona=human trial=4/5 seed=3
+    [human] task=2 persona=human trial=5/5 seed=4
+    → [human] task=2: qwk=0.2760  acc=0.3835
+    task=2 persona=1 trial=1/5 seed=0
+    task=2 persona=1 trial=2/5 seed=1
+    task=2 persona=1 trial=3/5 seed=2
+    task=2 persona=1 trial=4/5 seed=3
+    task=2 persona=1 trial=5/5 seed=4
+    task=2 persona=2 trial=1/5 seed=0
+    task=2 persona=2 trial=2/5 seed=1
+    task=2 persona=2 trial=3/5 seed=2
+    task=2 persona=2 trial=4/5 seed=3
+    task=2 persona=2 trial=5/5 seed=4
+    task=2 persona=3 trial=1/5 seed=0
+    task=2 persona=3 trial=2/5 seed=1
+    task=2 persona=3 trial=3/5 seed=2
+    task=2 persona=3 trial=4/5 seed=3
+    task=2 persona=3 trial=5/5 seed=4
+    task=2 persona=4 trial=1/5 seed=0
+    task=2 persona=4 trial=2/5 seed=1
+    task=2 persona=4 trial=3/5 seed=2
+    task=2 persona=4 trial=4/5 seed=3
+    task=2 persona=4 trial=5/5 seed=4
+    task=2 persona=5 trial=1/5 seed=0
+    task=2 persona=5 trial=2/5 seed=1
+    task=2 persona=5 trial=3/5 seed=2
+    task=2 persona=5 trial=4/5 seed=3
+    task=2 persona=5 trial=5/5 seed=4
+    task=2 persona=6 trial=1/5 seed=0
+    task=2 persona=6 trial=2/5 seed=1
+    task=2 persona=6 trial=3/5 seed=2
+    task=2 persona=6 trial=4/5 seed=3
+    task=2 persona=6 trial=5/5 seed=4
+    task=2 persona=7 trial=1/5 seed=0
+    task=2 persona=7 trial=2/5 seed=1
+    task=2 persona=7 trial=3/5 seed=2
+    task=2 persona=7 trial=4/5 seed=3
+    task=2 persona=7 trial=5/5 seed=4
+    → task=2 model avg (7 persona(s)): qwk=0.1832  acc=0.4977
+
+  ── task 3 ──
+    [human] task=3 persona=human trial=1/5 seed=0
+    [human] task=3 persona=human trial=2/5 seed=1
+    [human] task=3 persona=human trial=3/5 seed=2
+    [human] task=3 persona=human trial=4/5 seed=3
+    [human] task=3 persona=human trial=5/5 seed=4
+    → [human] task=3: qwk=0.2261  acc=0.5599
+    task=3 persona=1 trial=1/5 seed=0
+    task=3 persona=1 trial=2/5 seed=1
+    task=3 persona=1 trial=3/5 seed=2
+    task=3 persona=1 trial=4/5 seed=3
+    task=3 persona=1 trial=5/5 seed=4
+    task=3 persona=2 trial=1/5 seed=0
+    task=3 persona=2 trial=2/5 seed=1
+    task=3 persona=2 trial=3/5 seed=2
+    task=3 persona=2 trial=4/5 seed=3
+    task=3 persona=2 trial=5/5 seed=4
+    task=3 persona=3 trial=1/5 seed=0
+    task=3 persona=3 trial=2/5 seed=1
+    task=3 persona=3 trial=3/5 seed=2
+    task=3 persona=3 trial=4/5 seed=3
+    task=3 persona=3 trial=5/5 seed=4
+    task=3 persona=4 trial=1/5 seed=0
+    task=3 persona=4 trial=2/5 seed=1
+    task=3 persona=4 trial=3/5 seed=2
+    task=3 persona=4 trial=4/5 seed=3
+    task=3 persona=4 trial=5/5 seed=4
+    task=3 persona=5 trial=1/5 seed=0
+    task=3 persona=5 trial=2/5 seed=1
+    task=3 persona=5 trial=3/5 seed=2
+    task=3 persona=5 trial=4/5 seed=3
+    task=3 persona=5 trial=5/5 seed=4
+    task=3 persona=6 trial=1/5 seed=0
+    task=3 persona=6 trial=2/5 seed=1
+    task=3 persona=6 trial=3/5 seed=2
+    task=3 persona=6 trial=4/5 seed=3
+    task=3 persona=6 trial=5/5 seed=4
+    task=3 persona=7 trial=1/5 seed=0
+    task=3 persona=7 trial=2/5 seed=1
+    task=3 persona=7 trial=3/5 seed=2
+    task=3 persona=7 trial=4/5 seed=3
+    task=3 persona=7 trial=5/5 seed=4
+    → task=3 model avg (7 persona(s)): qwk=0.2392  acc=0.7231
+
+  ── task 4 ──
+    [human] task=4 persona=human trial=1/5 seed=0
+    [human] task=4 persona=human trial=2/5 seed=1
+    [human] task=4 persona=human trial=3/5 seed=2
+    [human] task=4 persona=human trial=4/5 seed=3
+    [human] task=4 persona=human trial=5/5 seed=4
+    → [human] task=4: qwk=0.3152  acc=0.6142
+    task=4 persona=1 trial=1/5 seed=0
+    task=4 persona=1 trial=2/5 seed=1
+    task=4 persona=1 trial=3/5 seed=2
+    task=4 persona=1 trial=4/5 seed=3
+    task=4 persona=1 trial=5/5 seed=4
+    task=4 persona=2 trial=1/5 seed=0
+    task=4 persona=2 trial=2/5 seed=1
+    task=4 persona=2 trial=3/5 seed=2
+    task=4 persona=2 trial=4/5 seed=3
+    task=4 persona=2 trial=5/5 seed=4
+    task=4 persona=3 trial=1/5 seed=0
+    task=4 persona=3 trial=2/5 seed=1
+    task=4 persona=3 trial=3/5 seed=2
+    task=4 persona=3 trial=4/5 seed=3
+    task=4 persona=3 trial=5/5 seed=4
+    task=4 persona=4 trial=1/5 seed=0
+    task=4 persona=4 trial=2/5 seed=1
+    task=4 persona=4 trial=3/5 seed=2
+    task=4 persona=4 trial=4/5 seed=3
+    task=4 persona=4 trial=5/5 seed=4
+    task=4 persona=5 trial=1/5 seed=0
+    task=4 persona=5 trial=2/5 seed=1
+    task=4 persona=5 trial=3/5 seed=2
+    task=4 persona=5 trial=4/5 seed=3
+    task=4 persona=5 trial=5/5 seed=4
+    → task=4 model avg (5 persona(s)): qwk=0.1933  acc=0.7375
+
+  ── task 5 ──
+    [human] task=5 persona=human trial=1/5 seed=0
+    [human] task=5 persona=human trial=2/5 seed=1
+    [human] task=5 persona=human trial=3/5 seed=2
+    [human] task=5 persona=human trial=4/5 seed=3
+    [human] task=5 persona=human trial=5/5 seed=4
+    → [human] task=5: qwk=0.4546  acc=0.7784
+    task=5 persona=1 trial=1/5 seed=0
+    task=5 persona=1 trial=2/5 seed=1
+    task=5 persona=1 trial=3/5 seed=2
+    task=5 persona=1 trial=4/5 seed=3
+    task=5 persona=1 trial=5/5 seed=4
+    task=5 persona=2 trial=1/5 seed=0
+    task=5 persona=2 trial=2/5 seed=1
+    task=5 persona=2 trial=3/5 seed=2
+    task=5 persona=2 trial=4/5 seed=3
+    task=5 persona=2 trial=5/5 seed=4
+    task=5 persona=3 trial=1/5 seed=0
+    task=5 persona=3 trial=2/5 seed=1
+    task=5 persona=3 trial=3/5 seed=2
+    task=5 persona=3 trial=4/5 seed=3
+    task=5 persona=3 trial=5/5 seed=4
+    task=5 persona=4 trial=1/5 seed=0
+    task=5 persona=4 trial=2/5 seed=1
+    task=5 persona=4 trial=3/5 seed=2
+    task=5 persona=4 trial=4/5 seed=3
+    task=5 persona=4 trial=5/5 seed=4
+    task=5 persona=5 trial=1/5 seed=0
+    task=5 persona=5 trial=2/5 seed=1
+    task=5 persona=5 trial=3/5 seed=2
+    task=5 persona=5 trial=4/5 seed=3
+    task=5 persona=5 trial=5/5 seed=4
+    task=5 persona=6 trial=1/5 seed=0
+    task=5 persona=6 trial=2/5 seed=1
+    task=5 persona=6 trial=3/5 seed=2
+    task=5 persona=6 trial=4/5 seed=3
+    task=5 persona=6 trial=5/5 seed=4
+    → task=5 model avg (6 persona(s)): qwk=0.4216  acc=0.7005
+
+  ── task 6 ──
+    [human] task=6 persona=human trial=1/5 seed=0
+    [human] task=6 persona=human trial=2/5 seed=1
+    [human] task=6 persona=human trial=3/5 seed=2
+    [human] task=6 persona=human trial=4/5 seed=3
+    [human] task=6 persona=human trial=5/5 seed=4
+    → [human] task=6: qwk=0.4566  acc=0.8485
+    task=6 persona=1 trial=1/5 seed=0
+    task=6 persona=1 trial=2/5 seed=1
+    task=6 persona=1 trial=3/5 seed=2
+    task=6 persona=1 trial=4/5 seed=3
+    task=6 persona=1 trial=5/5 seed=4
+    task=6 persona=2 trial=1/5 seed=0
+      [null] 1 sentinel record(s) (null-score responses excluded from grading) skipped in metrics
+    task=6 persona=2 trial=2/5 seed=1
+      [null] 1 sentinel record(s) (null-score responses excluded from grading) skipped in metrics
+    task=6 persona=2 trial=3/5 seed=2
+      [null] 1 sentinel record(s) (null-score responses excluded from grading) skipped in metrics
+    task=6 persona=2 trial=4/5 seed=3
+      [null] 1 sentinel record(s) (null-score responses excluded from grading) skipped in metrics
+    task=6 persona=2 trial=5/5 seed=4
+      [null] 1 sentinel record(s) (null-score responses excluded from grading) skipped in metrics
+    task=6 persona=3 trial=1/5 seed=0
+    task=6 persona=3 trial=2/5 seed=1
+    task=6 persona=3 trial=3/5 seed=2
+    task=6 persona=3 trial=4/5 seed=3
+    task=6 persona=3 trial=5/5 seed=4
+    task=6 persona=4 trial=1/5 seed=0
+    task=6 persona=4 trial=2/5 seed=1
+    task=6 persona=4 trial=3/5 seed=2
+    task=6 persona=4 trial=4/5 seed=3
+    task=6 persona=4 trial=5/5 seed=4
+    task=6 persona=5 trial=1/5 seed=0
+    task=6 persona=5 trial=2/5 seed=1
+    task=6 persona=5 trial=3/5 seed=2
+    task=6 persona=5 trial=4/5 seed=3
+    task=6 persona=5 trial=5/5 seed=4
+    task=6 persona=6 trial=1/5 seed=0
+    task=6 persona=6 trial=2/5 seed=1
+    task=6 persona=6 trial=3/5 seed=2
+    task=6 persona=6 trial=4/5 seed=3
+    task=6 persona=6 trial=5/5 seed=4
+    task=6 persona=7 trial=1/5 seed=0
+    task=6 persona=7 trial=2/5 seed=1
+    task=6 persona=7 trial=3/5 seed=2
+    task=6 persona=7 trial=4/5 seed=3
+    task=6 persona=7 trial=5/5 seed=4
+    → task=6 model avg (7 persona(s)): qwk=0.5179  acc=0.7097
+
+  ── task 7 ──
+    [human] task=7 persona=human trial=1/5 seed=0
+    [human] task=7 persona=human trial=2/5 seed=1
+    [human] task=7 persona=human trial=3/5 seed=2
+    [human] task=7 persona=human trial=4/5 seed=3
+    [human] task=7 persona=human trial=5/5 seed=4
+    → [human] task=7: qwk=0.2989  acc=0.5618
+    task=7 persona=1 trial=1/5 seed=0
+    task=7 persona=1 trial=2/5 seed=1
+    task=7 persona=1 trial=3/5 seed=2
+    task=7 persona=1 trial=4/5 seed=3
+    task=7 persona=1 trial=5/5 seed=4
+    task=7 persona=2 trial=1/5 seed=0
+    task=7 persona=2 trial=2/5 seed=1
+    task=7 persona=2 trial=3/5 seed=2
+    task=7 persona=2 trial=4/5 seed=3
+    task=7 persona=2 trial=5/5 seed=4
+    task=7 persona=3 trial=1/5 seed=0
+    task=7 persona=3 trial=2/5 seed=1
+    task=7 persona=3 trial=3/5 seed=2
+    task=7 persona=3 trial=4/5 seed=3
+    task=7 persona=3 trial=5/5 seed=4
+    task=7 persona=4 trial=1/5 seed=0
+    task=7 persona=4 trial=2/5 seed=1
+    task=7 persona=4 trial=3/5 seed=2
+    task=7 persona=4 trial=4/5 seed=3
+    task=7 persona=4 trial=5/5 seed=4
+    task=7 persona=5 trial=1/5 seed=0
+    task=7 persona=5 trial=2/5 seed=1
+    task=7 persona=5 trial=3/5 seed=2
+    task=7 persona=5 trial=4/5 seed=3
+    task=7 persona=5 trial=5/5 seed=4
+    task=7 persona=6 trial=1/5 seed=0
+    task=7 persona=6 trial=2/5 seed=1
+    task=7 persona=6 trial=3/5 seed=2
+    task=7 persona=6 trial=4/5 seed=3
+    task=7 persona=6 trial=5/5 seed=4
+    task=7 persona=7 trial=1/5 seed=0
+    task=7 persona=7 trial=2/5 seed=1
+    task=7 persona=7 trial=3/5 seed=2
+    task=7 persona=7 trial=4/5 seed=3
+    task=7 persona=7 trial=5/5 seed=4
+    task=7 persona=8 trial=1/5 seed=0
+    task=7 persona=8 trial=2/5 seed=1
+    task=7 persona=8 trial=3/5 seed=2
+    task=7 persona=8 trial=4/5 seed=3
+    task=7 persona=8 trial=5/5 seed=4
+    task=7 persona=9 trial=1/5 seed=0
+    task=7 persona=9 trial=2/5 seed=1
+    task=7 persona=9 trial=3/5 seed=2
+    task=7 persona=9 trial=4/5 seed=3
+    task=7 persona=9 trial=5/5 seed=4
+    task=7 persona=10 trial=1/5 seed=0
+    task=7 persona=10 trial=2/5 seed=1
+    task=7 persona=10 trial=3/5 seed=2
+    task=7 persona=10 trial=4/5 seed=3
+    task=7 persona=10 trial=5/5 seed=4
+    → task=7 model avg (10 persona(s)): qwk=0.1440  acc=0.7223
+
+  ── task 8 ──
+    [human] task=8 persona=human trial=1/5 seed=0
+    [human] task=8 persona=human trial=2/5 seed=1
+    [human] task=8 persona=human trial=3/5 seed=2
+    [human] task=8 persona=human trial=4/5 seed=3
+    [human] task=8 persona=human trial=5/5 seed=4
+    → [human] task=8: qwk=0.2499  acc=0.5063
+    task=8 persona=1 trial=1/5 seed=0
+    task=8 persona=1 trial=2/5 seed=1
+    task=8 persona=1 trial=3/5 seed=2
+    task=8 persona=1 trial=4/5 seed=3
+    task=8 persona=1 trial=5/5 seed=4
+    task=8 persona=2 trial=1/5 seed=0
+    task=8 persona=2 trial=2/5 seed=1
+    task=8 persona=2 trial=3/5 seed=2
+    task=8 persona=2 trial=4/5 seed=3
+    task=8 persona=2 trial=5/5 seed=4
+    task=8 persona=3 trial=1/5 seed=0
+      [null] 1 sentinel record(s) (null-score responses excluded from grading) skipped in metrics
+    task=8 persona=3 trial=2/5 seed=1
+      [null] 1 sentinel record(s) (null-score responses excluded from grading) skipped in metrics
+    task=8 persona=3 trial=3/5 seed=2
+      [null] 1 sentinel record(s) (null-score responses excluded from grading) skipped in metrics
+    task=8 persona=3 trial=4/5 seed=3
+      [null] 1 sentinel record(s) (null-score responses excluded from grading) skipped in metrics
+    task=8 persona=3 trial=5/5 seed=4
+      [null] 1 sentinel record(s) (null-score responses excluded from grading) skipped in metrics
+    task=8 persona=4 trial=1/5 seed=0
+    task=8 persona=4 trial=2/5 seed=1
+    task=8 persona=4 trial=3/5 seed=2
+    task=8 persona=4 trial=4/5 seed=3
+    task=8 persona=4 trial=5/5 seed=4
+    task=8 persona=5 trial=1/5 seed=0
+    task=8 persona=5 trial=2/5 seed=1
+    task=8 persona=5 trial=3/5 seed=2
+    task=8 persona=5 trial=4/5 seed=3
+    task=8 persona=5 trial=5/5 seed=4
+    → task=8 model avg (5 persona(s)): qwk=0.1194  acc=0.8266
+
+  ── task 9 ──
+    [human] task=9 persona=human trial=1/5 seed=0
+    [human] task=9 persona=human trial=2/5 seed=1
+    [human] task=9 persona=human trial=3/5 seed=2
+    [human] task=9 persona=human trial=4/5 seed=3
+    [human] task=9 persona=human trial=5/5 seed=4
+    → [human] task=9: qwk=0.3853  acc=0.5377
+    task=9 persona=1 trial=1/5 seed=0
+    task=9 persona=1 trial=2/5 seed=1
+    task=9 persona=1 trial=3/5 seed=2
+    task=9 persona=1 trial=4/5 seed=3
+    task=9 persona=1 trial=5/5 seed=4
+    task=9 persona=2 trial=1/5 seed=0
+    task=9 persona=2 trial=2/5 seed=1
+    task=9 persona=2 trial=3/5 seed=2
+    task=9 persona=2 trial=4/5 seed=3
+    task=9 persona=2 trial=5/5 seed=4
+    task=9 persona=3 trial=1/5 seed=0
+    task=9 persona=3 trial=2/5 seed=1
+    task=9 persona=3 trial=3/5 seed=2
+    task=9 persona=3 trial=4/5 seed=3
+    task=9 persona=3 trial=5/5 seed=4
+    task=9 persona=4 trial=1/5 seed=0
+    task=9 persona=4 trial=2/5 seed=1
+    task=9 persona=4 trial=3/5 seed=2
+    task=9 persona=4 trial=4/5 seed=3
+    task=9 persona=4 trial=5/5 seed=4
+    task=9 persona=5 trial=1/5 seed=0
+    task=9 persona=5 trial=2/5 seed=1
+    task=9 persona=5 trial=3/5 seed=2
+    task=9 persona=5 trial=4/5 seed=3
+    task=9 persona=5 trial=5/5 seed=4
+    task=9 persona=6 trial=1/5 seed=0
+    task=9 persona=6 trial=2/5 seed=1
+    task=9 persona=6 trial=3/5 seed=2
+    task=9 persona=6 trial=4/5 seed=3
+    task=9 persona=6 trial=5/5 seed=4
+    task=9 persona=7 trial=1/5 seed=0
+    task=9 persona=7 trial=2/5 seed=1
+    task=9 persona=7 trial=3/5 seed=2
+    task=9 persona=7 trial=4/5 seed=3
+    task=9 persona=7 trial=5/5 seed=4
+    → task=9 model avg (7 persona(s)): qwk=0.2208  acc=0.6874
+
+  ── task 10 ──
+    [human] task=10 persona=human trial=1/5 seed=0
+    [human] task=10 persona=human trial=2/5 seed=1
+    [human] task=10 persona=human trial=3/5 seed=2
+    [human] task=10 persona=human trial=4/5 seed=3
+    [human] task=10 persona=human trial=5/5 seed=4
+    → [human] task=10: qwk=0.4910  acc=0.6633
+    task=10 persona=1 trial=1/5 seed=0
+    task=10 persona=1 trial=2/5 seed=1
+    task=10 persona=1 trial=3/5 seed=2
+    task=10 persona=1 trial=4/5 seed=3
+    task=10 persona=1 trial=5/5 seed=4
+    task=10 persona=2 trial=1/5 seed=0
+    task=10 persona=2 trial=2/5 seed=1
+    task=10 persona=2 trial=3/5 seed=2
+    task=10 persona=2 trial=4/5 seed=3
+    task=10 persona=2 trial=5/5 seed=4
+    task=10 persona=3 trial=1/5 seed=0
+    task=10 persona=3 trial=2/5 seed=1
+    task=10 persona=3 trial=3/5 seed=2
+    task=10 persona=3 trial=4/5 seed=3
+    task=10 persona=3 trial=5/5 seed=4
+    task=10 persona=4 trial=1/5 seed=0
+    task=10 persona=4 trial=2/5 seed=1
+    task=10 persona=4 trial=3/5 seed=2
+    task=10 persona=4 trial=4/5 seed=3
+    task=10 persona=4 trial=5/5 seed=4
+    task=10 persona=5 trial=1/5 seed=0
+    task=10 persona=5 trial=2/5 seed=1
+    task=10 persona=5 trial=3/5 seed=2
+    task=10 persona=5 trial=4/5 seed=3
+    task=10 persona=5 trial=5/5 seed=4
+    task=10 persona=6 trial=1/5 seed=0
+    task=10 persona=6 trial=2/5 seed=1
+    task=10 persona=6 trial=3/5 seed=2
+    task=10 persona=6 trial=4/5 seed=3
+    task=10 persona=6 trial=5/5 seed=4
+    task=10 persona=7 trial=1/5 seed=0
+    task=10 persona=7 trial=2/5 seed=1
+    task=10 persona=7 trial=3/5 seed=2
+    task=10 persona=7 trial=4/5 seed=3
+    task=10 persona=7 trial=5/5 seed=4
+    task=10 persona=8 trial=1/5 seed=0
+    task=10 persona=8 trial=2/5 seed=1
+    task=10 persona=8 trial=3/5 seed=2
+    task=10 persona=8 trial=4/5 seed=3
+    task=10 persona=8 trial=5/5 seed=4
+    → task=10 model avg (8 persona(s)): qwk=0.3809  acc=0.7608
+
+  ✓ Bag-of-Words Upfront Reveal Baseline | budget100_noexpl
+    model overall: qwk=0.2782  acc=0.6787  |  human (informational): qwk=0.3563  acc=0.5867
+
+  Agent: Bag-of-Words Dynamic Reveal Baseline
+
+  ── task 1 ──
+    [human] task=1 persona=human trial=1/5 seed=0
+    [human] task=1 persona=human trial=2/5 seed=1
+    [human] task=1 persona=human trial=3/5 seed=2
+    [human] task=1 persona=human trial=4/5 seed=3
+    [human] task=1 persona=human trial=5/5 seed=4
+    → [human] task=1: qwk=0.4016  acc=0.4041
+    task=1 persona=1 trial=1/5 seed=0
+    task=1 persona=1 trial=2/5 seed=1
+    task=1 persona=1 trial=3/5 seed=2
+    task=1 persona=1 trial=4/5 seed=3
+    task=1 persona=1 trial=5/5 seed=4
+    task=1 persona=2 trial=1/5 seed=0
+    task=1 persona=2 trial=2/5 seed=1
+    task=1 persona=2 trial=3/5 seed=2
+    task=1 persona=2 trial=4/5 seed=3
+    task=1 persona=2 trial=5/5 seed=4
+    task=1 persona=3 trial=1/5 seed=0
+    task=1 persona=3 trial=2/5 seed=1
+    task=1 persona=3 trial=3/5 seed=2
+    task=1 persona=3 trial=4/5 seed=3
+    task=1 persona=3 trial=5/5 seed=4
+    task=1 persona=4 trial=1/5 seed=0
+    task=1 persona=4 trial=2/5 seed=1
+    task=1 persona=4 trial=3/5 seed=2
+    task=1 persona=4 trial=4/5 seed=3
+    task=1 persona=4 trial=5/5 seed=4
+    task=1 persona=5 trial=1/5 seed=0
+    task=1 persona=5 trial=2/5 seed=1
+    task=1 persona=5 trial=3/5 seed=2
+    task=1 persona=5 trial=4/5 seed=3
+    task=1 persona=5 trial=5/5 seed=4
+    task=1 persona=6 trial=1/5 seed=0
+    task=1 persona=6 trial=2/5 seed=1
+    task=1 persona=6 trial=3/5 seed=2
+    task=1 persona=6 trial=4/5 seed=3
+    task=1 persona=6 trial=5/5 seed=4
+    task=1 persona=7 trial=1/5 seed=0
+    task=1 persona=7 trial=2/5 seed=1
+    task=1 persona=7 trial=3/5 seed=2
+    task=1 persona=7 trial=4/5 seed=3
+    task=1 persona=7 trial=5/5 seed=4
+    → task=1 model avg (7 persona(s)): qwk=0.3475  acc=0.4123
+
+  ── task 2 ──
+    [human] task=2 persona=human trial=1/5 seed=0
+    [human] task=2 persona=human trial=2/5 seed=1
+    [human] task=2 persona=human trial=3/5 seed=2
+    [human] task=2 persona=human trial=4/5 seed=3
+    [human] task=2 persona=human trial=5/5 seed=4
+    → [human] task=2: qwk=0.3202  acc=0.3979
+    task=2 persona=1 trial=1/5 seed=0
+    task=2 persona=1 trial=2/5 seed=1
+    task=2 persona=1 trial=3/5 seed=2
+    task=2 persona=1 trial=4/5 seed=3
+    task=2 persona=1 trial=5/5 seed=4
+    task=2 persona=2 trial=1/5 seed=0
+    task=2 persona=2 trial=2/5 seed=1
+    task=2 persona=2 trial=3/5 seed=2
+    task=2 persona=2 trial=4/5 seed=3
+    task=2 persona=2 trial=5/5 seed=4
+    task=2 persona=3 trial=1/5 seed=0
+    task=2 persona=3 trial=2/5 seed=1
+    task=2 persona=3 trial=3/5 seed=2
+    task=2 persona=3 trial=4/5 seed=3
+    task=2 persona=3 trial=5/5 seed=4
+    task=2 persona=4 trial=1/5 seed=0
+    task=2 persona=4 trial=2/5 seed=1
+    task=2 persona=4 trial=3/5 seed=2
+    task=2 persona=4 trial=4/5 seed=3
+    task=2 persona=4 trial=5/5 seed=4
+    task=2 persona=5 trial=1/5 seed=0
+    task=2 persona=5 trial=2/5 seed=1
+    task=2 persona=5 trial=3/5 seed=2
+    task=2 persona=5 trial=4/5 seed=3
+    task=2 persona=5 trial=5/5 seed=4
+    task=2 persona=6 trial=1/5 seed=0
+    task=2 persona=6 trial=2/5 seed=1
+    task=2 persona=6 trial=3/5 seed=2
+    task=2 persona=6 trial=4/5 seed=3
+    task=2 persona=6 trial=5/5 seed=4
+    task=2 persona=7 trial=1/5 seed=0
+    task=2 persona=7 trial=2/5 seed=1
+    task=2 persona=7 trial=3/5 seed=2
+    task=2 persona=7 trial=4/5 seed=3
+    task=2 persona=7 trial=5/5 seed=4
+    → task=2 model avg (7 persona(s)): qwk=0.2011  acc=0.4885
+
+  ── task 3 ──
+    [human] task=3 persona=human trial=1/5 seed=0
+    [human] task=3 persona=human trial=2/5 seed=1
+    [human] task=3 persona=human trial=3/5 seed=2
+    [human] task=3 persona=human trial=4/5 seed=3
+    [human] task=3 persona=human trial=5/5 seed=4
+    → [human] task=3: qwk=0.2650  acc=0.5689
+    task=3 persona=1 trial=1/5 seed=0
+    task=3 persona=1 trial=2/5 seed=1
+    task=3 persona=1 trial=3/5 seed=2
+    task=3 persona=1 trial=4/5 seed=3
+    task=3 persona=1 trial=5/5 seed=4
+    task=3 persona=2 trial=1/5 seed=0
+    task=3 persona=2 trial=2/5 seed=1
+    task=3 persona=2 trial=3/5 seed=2
+    task=3 persona=2 trial=4/5 seed=3
+    task=3 persona=2 trial=5/5 seed=4
+    task=3 persona=3 trial=1/5 seed=0
+    task=3 persona=3 trial=2/5 seed=1
+    task=3 persona=3 trial=3/5 seed=2
+    task=3 persona=3 trial=4/5 seed=3
+    task=3 persona=3 trial=5/5 seed=4
+    task=3 persona=4 trial=1/5 seed=0
+    task=3 persona=4 trial=2/5 seed=1
+    task=3 persona=4 trial=3/5 seed=2
+    task=3 persona=4 trial=4/5 seed=3
+    task=3 persona=4 trial=5/5 seed=4
+    task=3 persona=5 trial=1/5 seed=0
+    task=3 persona=5 trial=2/5 seed=1
+    task=3 persona=5 trial=3/5 seed=2
+    task=3 persona=5 trial=4/5 seed=3
+    task=3 persona=5 trial=5/5 seed=4
+    task=3 persona=6 trial=1/5 seed=0
+    task=3 persona=6 trial=2/5 seed=1
+    task=3 persona=6 trial=3/5 seed=2
+    task=3 persona=6 trial=4/5 seed=3
+    task=3 persona=6 trial=5/5 seed=4
+    task=3 persona=7 trial=1/5 seed=0
+    task=3 persona=7 trial=2/5 seed=1
+    task=3 persona=7 trial=3/5 seed=2
+    task=3 persona=7 trial=4/5 seed=3
+    task=3 persona=7 trial=5/5 seed=4
+    → task=3 model avg (7 persona(s)): qwk=0.2469  acc=0.7099
+
+  ── task 4 ──
+    [human] task=4 persona=human trial=1/5 seed=0
+    [human] task=4 persona=human trial=2/5 seed=1
+    [human] task=4 persona=human trial=3/5 seed=2
+    [human] task=4 persona=human trial=4/5 seed=3
+    [human] task=4 persona=human trial=5/5 seed=4
+    → [human] task=4: qwk=0.3182  acc=0.5970
+    task=4 persona=1 trial=1/5 seed=0
+    task=4 persona=1 trial=2/5 seed=1
+    task=4 persona=1 trial=3/5 seed=2
+    task=4 persona=1 trial=4/5 seed=3
+    task=4 persona=1 trial=5/5 seed=4
+    task=4 persona=2 trial=1/5 seed=0
+    task=4 persona=2 trial=2/5 seed=1
+    task=4 persona=2 trial=3/5 seed=2
+    task=4 persona=2 trial=4/5 seed=3
+    task=4 persona=2 trial=5/5 seed=4
+    task=4 persona=3 trial=1/5 seed=0
+    task=4 persona=3 trial=2/5 seed=1
+    task=4 persona=3 trial=3/5 seed=2
+    task=4 persona=3 trial=4/5 seed=3
+    task=4 persona=3 trial=5/5 seed=4
+    task=4 persona=4 trial=1/5 seed=0
+    task=4 persona=4 trial=2/5 seed=1
+    task=4 persona=4 trial=3/5 seed=2
+    task=4 persona=4 trial=4/5 seed=3
+    task=4 persona=4 trial=5/5 seed=4
+    task=4 persona=5 trial=1/5 seed=0
+    task=4 persona=5 trial=2/5 seed=1
+    task=4 persona=5 trial=3/5 seed=2
+    task=4 persona=5 trial=4/5 seed=3
+    task=4 persona=5 trial=5/5 seed=4
+    → task=4 model avg (5 persona(s)): qwk=0.2349  acc=0.7361
+
+  ── task 5 ──
+    [human] task=5 persona=human trial=1/5 seed=0
+    [human] task=5 persona=human trial=2/5 seed=1
+    [human] task=5 persona=human trial=3/5 seed=2
+    [human] task=5 persona=human trial=4/5 seed=3
+    [human] task=5 persona=human trial=5/5 seed=4
+    → [human] task=5: qwk=0.5448  acc=0.7539
+    task=5 persona=1 trial=1/5 seed=0
+    task=5 persona=1 trial=2/5 seed=1
+    task=5 persona=1 trial=3/5 seed=2
+    task=5 persona=1 trial=4/5 seed=3
+    task=5 persona=1 trial=5/5 seed=4
+    task=5 persona=2 trial=1/5 seed=0
+    task=5 persona=2 trial=2/5 seed=1
+    task=5 persona=2 trial=3/5 seed=2
+    task=5 persona=2 trial=4/5 seed=3
+    task=5 persona=2 trial=5/5 seed=4
+    task=5 persona=3 trial=1/5 seed=0
+    task=5 persona=3 trial=2/5 seed=1
+    task=5 persona=3 trial=3/5 seed=2
+    task=5 persona=3 trial=4/5 seed=3
+    task=5 persona=3 trial=5/5 seed=4
+    task=5 persona=4 trial=1/5 seed=0
+    task=5 persona=4 trial=2/5 seed=1
+    task=5 persona=4 trial=3/5 seed=2
+    task=5 persona=4 trial=4/5 seed=3
+    task=5 persona=4 trial=5/5 seed=4
+    task=5 persona=5 trial=1/5 seed=0
+    task=5 persona=5 trial=2/5 seed=1
+    task=5 persona=5 trial=3/5 seed=2
+    task=5 persona=5 trial=4/5 seed=3
+    task=5 persona=5 trial=5/5 seed=4
+    task=5 persona=6 trial=1/5 seed=0
+    task=5 persona=6 trial=2/5 seed=1
+    task=5 persona=6 trial=3/5 seed=2
+    task=5 persona=6 trial=4/5 seed=3
+    task=5 persona=6 trial=5/5 seed=4
+    → task=5 model avg (6 persona(s)): qwk=0.4468  acc=0.6928
+
+  ── task 6 ──
+    [human] task=6 persona=human trial=1/5 seed=0
+    [human] task=6 persona=human trial=2/5 seed=1
+    [human] task=6 persona=human trial=3/5 seed=2
+    [human] task=6 persona=human trial=4/5 seed=3
+    [human] task=6 persona=human trial=5/5 seed=4
+    → [human] task=6: qwk=0.5058  acc=0.8202
+    task=6 persona=1 trial=1/5 seed=0
+    task=6 persona=1 trial=2/5 seed=1
+    task=6 persona=1 trial=3/5 seed=2
+    task=6 persona=1 trial=4/5 seed=3
+    task=6 persona=1 trial=5/5 seed=4
+    task=6 persona=2 trial=1/5 seed=0
+      [null] 1 sentinel record(s) (null-score responses excluded from grading) skipped in metrics
+    task=6 persona=2 trial=2/5 seed=1
+      [null] 1 sentinel record(s) (null-score responses excluded from grading) skipped in metrics
+    task=6 persona=2 trial=3/5 seed=2
+      [null] 1 sentinel record(s) (null-score responses excluded from grading) skipped in metrics
+    task=6 persona=2 trial=4/5 seed=3
+      [null] 1 sentinel record(s) (null-score responses excluded from grading) skipped in metrics
+    task=6 persona=2 trial=5/5 seed=4
+      [null] 1 sentinel record(s) (null-score responses excluded from grading) skipped in metrics
+    task=6 persona=3 trial=1/5 seed=0
+    task=6 persona=3 trial=2/5 seed=1
+    task=6 persona=3 trial=3/5 seed=2
+    task=6 persona=3 trial=4/5 seed=3
+    task=6 persona=3 trial=5/5 seed=4
+    task=6 persona=4 trial=1/5 seed=0
+    task=6 persona=4 trial=2/5 seed=1
+    task=6 persona=4 trial=3/5 seed=2
+    task=6 persona=4 trial=4/5 seed=3
+    task=6 persona=4 trial=5/5 seed=4
+    task=6 persona=5 trial=1/5 seed=0
+    task=6 persona=5 trial=2/5 seed=1
+    task=6 persona=5 trial=3/5 seed=2
+    task=6 persona=5 trial=4/5 seed=3
+    task=6 persona=5 trial=5/5 seed=4
+    task=6 persona=6 trial=1/5 seed=0
+    task=6 persona=6 trial=2/5 seed=1
+    task=6 persona=6 trial=3/5 seed=2
+    task=6 persona=6 trial=4/5 seed=3
+    task=6 persona=6 trial=5/5 seed=4
+    task=6 persona=7 trial=1/5 seed=0
+    task=6 persona=7 trial=2/5 seed=1
+    task=6 persona=7 trial=3/5 seed=2
+    task=6 persona=7 trial=4/5 seed=3
+    task=6 persona=7 trial=5/5 seed=4
+    → task=6 model avg (7 persona(s)): qwk=0.5559  acc=0.6731
+
+  ── task 7 ──
+    [human] task=7 persona=human trial=1/5 seed=0
+    [human] task=7 persona=human trial=2/5 seed=1
+    [human] task=7 persona=human trial=3/5 seed=2
+    [human] task=7 persona=human trial=4/5 seed=3
+    [human] task=7 persona=human trial=5/5 seed=4
+    → [human] task=7: qwk=0.3498  acc=0.5681
+    task=7 persona=1 trial=1/5 seed=0
+    task=7 persona=1 trial=2/5 seed=1
+    task=7 persona=1 trial=3/5 seed=2
+    task=7 persona=1 trial=4/5 seed=3
+    task=7 persona=1 trial=5/5 seed=4
+    task=7 persona=2 trial=1/5 seed=0
+    task=7 persona=2 trial=2/5 seed=1
+    task=7 persona=2 trial=3/5 seed=2
+    task=7 persona=2 trial=4/5 seed=3
+    task=7 persona=2 trial=5/5 seed=4
+    task=7 persona=3 trial=1/5 seed=0
+    task=7 persona=3 trial=2/5 seed=1
+    task=7 persona=3 trial=3/5 seed=2
+    task=7 persona=3 trial=4/5 seed=3
+    task=7 persona=3 trial=5/5 seed=4
+    task=7 persona=4 trial=1/5 seed=0
+    task=7 persona=4 trial=2/5 seed=1
+    task=7 persona=4 trial=3/5 seed=2
+    task=7 persona=4 trial=4/5 seed=3
+    task=7 persona=4 trial=5/5 seed=4
+    task=7 persona=5 trial=1/5 seed=0
+    task=7 persona=5 trial=2/5 seed=1
+    task=7 persona=5 trial=3/5 seed=2
+    task=7 persona=5 trial=4/5 seed=3
+    task=7 persona=5 trial=5/5 seed=4
+    task=7 persona=6 trial=1/5 seed=0
+    task=7 persona=6 trial=2/5 seed=1
+    task=7 persona=6 trial=3/5 seed=2
+    task=7 persona=6 trial=4/5 seed=3
+    task=7 persona=6 trial=5/5 seed=4
+    task=7 persona=7 trial=1/5 seed=0
+    task=7 persona=7 trial=2/5 seed=1
+    task=7 persona=7 trial=3/5 seed=2
+    task=7 persona=7 trial=4/5 seed=3
+    task=7 persona=7 trial=5/5 seed=4
+    task=7 persona=8 trial=1/5 seed=0
+    task=7 persona=8 trial=2/5 seed=1
+    task=7 persona=8 trial=3/5 seed=2
+    task=7 persona=8 trial=4/5 seed=3
+    task=7 persona=8 trial=5/5 seed=4
+    task=7 persona=9 trial=1/5 seed=0
+    task=7 persona=9 trial=2/5 seed=1
+    task=7 persona=9 trial=3/5 seed=2
+    task=7 persona=9 trial=4/5 seed=3
+    task=7 persona=9 trial=5/5 seed=4
+    task=7 persona=10 trial=1/5 seed=0
+    task=7 persona=10 trial=2/5 seed=1
+    task=7 persona=10 trial=3/5 seed=2
+    task=7 persona=10 trial=4/5 seed=3
+    task=7 persona=10 trial=5/5 seed=4
+    → task=7 model avg (10 persona(s)): qwk=0.1802  acc=0.7188
+
+  ── task 8 ──
+    [human] task=8 persona=human trial=1/5 seed=0
+    [human] task=8 persona=human trial=2/5 seed=1
+    [human] task=8 persona=human trial=3/5 seed=2
+    [human] task=8 persona=human trial=4/5 seed=3
+    [human] task=8 persona=human trial=5/5 seed=4
+    → [human] task=8: qwk=0.2524  acc=0.5018
+    task=8 persona=1 trial=1/5 seed=0
+    task=8 persona=1 trial=2/5 seed=1
+    task=8 persona=1 trial=3/5 seed=2
+    task=8 persona=1 trial=4/5 seed=3
+    task=8 persona=1 trial=5/5 seed=4
+    task=8 persona=2 trial=1/5 seed=0
+    task=8 persona=2 trial=2/5 seed=1
+    task=8 persona=2 trial=3/5 seed=2
+    task=8 persona=2 trial=4/5 seed=3
+    task=8 persona=2 trial=5/5 seed=4
+    task=8 persona=3 trial=1/5 seed=0
+      [null] 1 sentinel record(s) (null-score responses excluded from grading) skipped in metrics
+    task=8 persona=3 trial=2/5 seed=1
+      [null] 1 sentinel record(s) (null-score responses excluded from grading) skipped in metrics
+    task=8 persona=3 trial=3/5 seed=2
+      [null] 1 sentinel record(s) (null-score responses excluded from grading) skipped in metrics
+    task=8 persona=3 trial=4/5 seed=3
+      [null] 1 sentinel record(s) (null-score responses excluded from grading) skipped in metrics
+    task=8 persona=3 trial=5/5 seed=4
+      [null] 1 sentinel record(s) (null-score responses excluded from grading) skipped in metrics
+    task=8 persona=4 trial=1/5 seed=0
+    task=8 persona=4 trial=2/5 seed=1
+    task=8 persona=4 trial=3/5 seed=2
+    task=8 persona=4 trial=4/5 seed=3
+    task=8 persona=4 trial=5/5 seed=4
+    task=8 persona=5 trial=1/5 seed=0
+    task=8 persona=5 trial=2/5 seed=1
+    task=8 persona=5 trial=3/5 seed=2
+    task=8 persona=5 trial=4/5 seed=3
+    task=8 persona=5 trial=5/5 seed=4
+    → task=8 model avg (5 persona(s)): qwk=0.1826  acc=0.8333
+
+  ── task 9 ──
+    [human] task=9 persona=human trial=1/5 seed=0
+    [human] task=9 persona=human trial=2/5 seed=1
+    [human] task=9 persona=human trial=3/5 seed=2
+    [human] task=9 persona=human trial=4/5 seed=3
+    [human] task=9 persona=human trial=5/5 seed=4
+    → [human] task=9: qwk=0.3756  acc=0.5205
+    task=9 persona=1 trial=1/5 seed=0
+    task=9 persona=1 trial=2/5 seed=1
+    task=9 persona=1 trial=3/5 seed=2
+    task=9 persona=1 trial=4/5 seed=3
+    task=9 persona=1 trial=5/5 seed=4
+    task=9 persona=2 trial=1/5 seed=0
+    task=9 persona=2 trial=2/5 seed=1
+    task=9 persona=2 trial=3/5 seed=2
+    task=9 persona=2 trial=4/5 seed=3
+    task=9 persona=2 trial=5/5 seed=4
+    task=9 persona=3 trial=1/5 seed=0
+    task=9 persona=3 trial=2/5 seed=1
+    task=9 persona=3 trial=3/5 seed=2
+    task=9 persona=3 trial=4/5 seed=3
+    task=9 persona=3 trial=5/5 seed=4
+    task=9 persona=4 trial=1/5 seed=0
+    task=9 persona=4 trial=2/5 seed=1
+    task=9 persona=4 trial=3/5 seed=2
+    task=9 persona=4 trial=4/5 seed=3
+    task=9 persona=4 trial=5/5 seed=4
+    task=9 persona=5 trial=1/5 seed=0
+    task=9 persona=5 trial=2/5 seed=1
+    task=9 persona=5 trial=3/5 seed=2
+    task=9 persona=5 trial=4/5 seed=3
+    task=9 persona=5 trial=5/5 seed=4
+    task=9 persona=6 trial=1/5 seed=0
+    task=9 persona=6 trial=2/5 seed=1
+    task=9 persona=6 trial=3/5 seed=2
+    task=9 persona=6 trial=4/5 seed=3
+    task=9 persona=6 trial=5/5 seed=4
+    task=9 persona=7 trial=1/5 seed=0
+    task=9 persona=7 trial=2/5 seed=1
+    task=9 persona=7 trial=3/5 seed=2
+    task=9 persona=7 trial=4/5 seed=3
+    task=9 persona=7 trial=5/5 seed=4
+    → task=9 model avg (7 persona(s)): qwk=0.2540  acc=0.6902
+
+  ── task 10 ──
+    [human] task=10 persona=human trial=1/5 seed=0
+    [human] task=10 persona=human trial=2/5 seed=1
+    [human] task=10 persona=human trial=3/5 seed=2
+    [human] task=10 persona=human trial=4/5 seed=3
+    [human] task=10 persona=human trial=5/5 seed=4
+    → [human] task=10: qwk=0.4333  acc=0.6273
+    task=10 persona=1 trial=1/5 seed=0
+    task=10 persona=1 trial=2/5 seed=1
+    task=10 persona=1 trial=3/5 seed=2
+    task=10 persona=1 trial=4/5 seed=3
+    task=10 persona=1 trial=5/5 seed=4
+    task=10 persona=2 trial=1/5 seed=0
+    task=10 persona=2 trial=2/5 seed=1
+    task=10 persona=2 trial=3/5 seed=2
+    task=10 persona=2 trial=4/5 seed=3
+    task=10 persona=2 trial=5/5 seed=4
+    task=10 persona=3 trial=1/5 seed=0
+    task=10 persona=3 trial=2/5 seed=1
+    task=10 persona=3 trial=3/5 seed=2
+    task=10 persona=3 trial=4/5 seed=3
+    task=10 persona=3 trial=5/5 seed=4
+    task=10 persona=4 trial=1/5 seed=0
+    task=10 persona=4 trial=2/5 seed=1
+    task=10 persona=4 trial=3/5 seed=2
+    task=10 persona=4 trial=4/5 seed=3
+    task=10 persona=4 trial=5/5 seed=4
+    task=10 persona=5 trial=1/5 seed=0
+    task=10 persona=5 trial=2/5 seed=1
+    task=10 persona=5 trial=3/5 seed=2
+    task=10 persona=5 trial=4/5 seed=3
+    task=10 persona=5 trial=5/5 seed=4
+    task=10 persona=6 trial=1/5 seed=0
+    task=10 persona=6 trial=2/5 seed=1
+    task=10 persona=6 trial=3/5 seed=2
+    task=10 persona=6 trial=4/5 seed=3
+    task=10 persona=6 trial=5/5 seed=4
+    task=10 persona=7 trial=1/5 seed=0
+    task=10 persona=7 trial=2/5 seed=1
+    task=10 persona=7 trial=3/5 seed=2
+    task=10 persona=7 trial=4/5 seed=3
+    task=10 persona=7 trial=5/5 seed=4
+    task=10 persona=8 trial=1/5 seed=0
+    task=10 persona=8 trial=2/5 seed=1
+    task=10 persona=8 trial=3/5 seed=2
+    task=10 persona=8 trial=4/5 seed=3
+    task=10 persona=8 trial=5/5 seed=4
+    → task=10 model avg (8 persona(s)): qwk=0.3753  acc=0.7513
+
+  ✓ Bag-of-Words Dynamic Reveal Baseline | budget100_noexpl
+    model overall: qwk=0.3025  acc=0.6706  |  human (informational): qwk=0.3767  acc=0.5760
+
+  Agent: KNN Upfront Reveal Baseline
+
+  ── task 1 ──
+    [human] task=1 persona=human trial=1/5 seed=0
+    [human] task=1 persona=human trial=2/5 seed=1
+    [human] task=1 persona=human trial=3/5 seed=2
+    [human] task=1 persona=human trial=4/5 seed=3
+    [human] task=1 persona=human trial=5/5 seed=4
+    → [human] task=1: qwk=0.4023  acc=0.4103
+    task=1 persona=1 trial=1/5 seed=0
+    task=1 persona=1 trial=2/5 seed=1
+    task=1 persona=1 trial=3/5 seed=2
+    task=1 persona=1 trial=4/5 seed=3
+    task=1 persona=1 trial=5/5 seed=4
+    task=1 persona=2 trial=1/5 seed=0
+    task=1 persona=2 trial=2/5 seed=1
+    task=1 persona=2 trial=3/5 seed=2
+    task=1 persona=2 trial=4/5 seed=3
+    task=1 persona=2 trial=5/5 seed=4
+    task=1 persona=3 trial=1/5 seed=0
+    task=1 persona=3 trial=2/5 seed=1
+    task=1 persona=3 trial=3/5 seed=2
+    task=1 persona=3 trial=4/5 seed=3
+    task=1 persona=3 trial=5/5 seed=4
+    task=1 persona=4 trial=1/5 seed=0
+    task=1 persona=4 trial=2/5 seed=1
+    task=1 persona=4 trial=3/5 seed=2
+    task=1 persona=4 trial=4/5 seed=3
+    task=1 persona=4 trial=5/5 seed=4
+    task=1 persona=5 trial=1/5 seed=0
+    task=1 persona=5 trial=2/5 seed=1
+    task=1 persona=5 trial=3/5 seed=2
+    task=1 persona=5 trial=4/5 seed=3
+    task=1 persona=5 trial=5/5 seed=4
+    task=1 persona=6 trial=1/5 seed=0
+    task=1 persona=6 trial=2/5 seed=1
+    task=1 persona=6 trial=3/5 seed=2
+    task=1 persona=6 trial=4/5 seed=3
+    task=1 persona=6 trial=5/5 seed=4
+    task=1 persona=7 trial=1/5 seed=0
+    task=1 persona=7 trial=2/5 seed=1
+    task=1 persona=7 trial=3/5 seed=2
+    task=1 persona=7 trial=4/5 seed=3
+    task=1 persona=7 trial=5/5 seed=4
+    → task=1 model avg (7 persona(s)): qwk=0.4044  acc=0.4320
+
+  ── task 2 ──
+    [human] task=2 persona=human trial=1/5 seed=0
+    [human] task=2 persona=human trial=2/5 seed=1
+    [human] task=2 persona=human trial=3/5 seed=2
+    [human] task=2 persona=human trial=4/5 seed=3
+    [human] task=2 persona=human trial=5/5 seed=4
+    → [human] task=2: qwk=0.3029  acc=0.3917
+    task=2 persona=1 trial=1/5 seed=0
+    task=2 persona=1 trial=2/5 seed=1
+    task=2 persona=1 trial=3/5 seed=2
+    task=2 persona=1 trial=4/5 seed=3
+    task=2 persona=1 trial=5/5 seed=4
+    task=2 persona=2 trial=1/5 seed=0
+    task=2 persona=2 trial=2/5 seed=1
+    task=2 persona=2 trial=3/5 seed=2
+    task=2 persona=2 trial=4/5 seed=3
+    task=2 persona=2 trial=5/5 seed=4
+    task=2 persona=3 trial=1/5 seed=0
+    task=2 persona=3 trial=2/5 seed=1
+    task=2 persona=3 trial=3/5 seed=2
+    task=2 persona=3 trial=4/5 seed=3
+    task=2 persona=3 trial=5/5 seed=4
+    task=2 persona=4 trial=1/5 seed=0
+    task=2 persona=4 trial=2/5 seed=1
+    task=2 persona=4 trial=3/5 seed=2
+    task=2 persona=4 trial=4/5 seed=3
+    task=2 persona=4 trial=5/5 seed=4
+    task=2 persona=5 trial=1/5 seed=0
+    task=2 persona=5 trial=2/5 seed=1
+    task=2 persona=5 trial=3/5 seed=2
+    task=2 persona=5 trial=4/5 seed=3
+    task=2 persona=5 trial=5/5 seed=4
+    task=2 persona=6 trial=1/5 seed=0
+    task=2 persona=6 trial=2/5 seed=1
+    task=2 persona=6 trial=3/5 seed=2
+    task=2 persona=6 trial=4/5 seed=3
+    task=2 persona=6 trial=5/5 seed=4
+    task=2 persona=7 trial=1/5 seed=0
+    task=2 persona=7 trial=2/5 seed=1
+    task=2 persona=7 trial=3/5 seed=2
+    task=2 persona=7 trial=4/5 seed=3
+    task=2 persona=7 trial=5/5 seed=4
+    → task=2 model avg (7 persona(s)): qwk=0.2423  acc=0.4889
+
+  ── task 3 ──
+    [human] task=3 persona=human trial=1/5 seed=0
+    [human] task=3 persona=human trial=2/5 seed=1
+    [human] task=3 persona=human trial=3/5 seed=2
+    [human] task=3 persona=human trial=4/5 seed=3
+    [human] task=3 persona=human trial=5/5 seed=4
+    → [human] task=3: qwk=0.2898  acc=0.5617
+    task=3 persona=1 trial=1/5 seed=0
+    task=3 persona=1 trial=2/5 seed=1
+    task=3 persona=1 trial=3/5 seed=2
+    task=3 persona=1 trial=4/5 seed=3
+    task=3 persona=1 trial=5/5 seed=4
+    task=3 persona=2 trial=1/5 seed=0
+    task=3 persona=2 trial=2/5 seed=1
+    task=3 persona=2 trial=3/5 seed=2
+    task=3 persona=2 trial=4/5 seed=3
+    task=3 persona=2 trial=5/5 seed=4
+    task=3 persona=3 trial=1/5 seed=0
+    task=3 persona=3 trial=2/5 seed=1
+    task=3 persona=3 trial=3/5 seed=2
+    task=3 persona=3 trial=4/5 seed=3
+    task=3 persona=3 trial=5/5 seed=4
+    task=3 persona=4 trial=1/5 seed=0
+    task=3 persona=4 trial=2/5 seed=1
+    task=3 persona=4 trial=3/5 seed=2
+    task=3 persona=4 trial=4/5 seed=3
+    task=3 persona=4 trial=5/5 seed=4
+    task=3 persona=5 trial=1/5 seed=0
+    task=3 persona=5 trial=2/5 seed=1
+    task=3 persona=5 trial=3/5 seed=2
+    task=3 persona=5 trial=4/5 seed=3
+    task=3 persona=5 trial=5/5 seed=4
+    task=3 persona=6 trial=1/5 seed=0
+    task=3 persona=6 trial=2/5 seed=1
+    task=3 persona=6 trial=3/5 seed=2
+    task=3 persona=6 trial=4/5 seed=3
+    task=3 persona=6 trial=5/5 seed=4
+    task=3 persona=7 trial=1/5 seed=0
+    task=3 persona=7 trial=2/5 seed=1
+    task=3 persona=7 trial=3/5 seed=2
+    task=3 persona=7 trial=4/5 seed=3
+    task=3 persona=7 trial=5/5 seed=4
+    → task=3 model avg (7 persona(s)): qwk=0.2193  acc=0.6959
+
+  ── task 4 ──
+    [human] task=4 persona=human trial=1/5 seed=0
+    [human] task=4 persona=human trial=2/5 seed=1
+    [human] task=4 persona=human trial=3/5 seed=2
+    [human] task=4 persona=human trial=4/5 seed=3
+    [human] task=4 persona=human trial=5/5 seed=4
+    → [human] task=4: qwk=0.3593  acc=0.6219
+    task=4 persona=1 trial=1/5 seed=0
+    task=4 persona=1 trial=2/5 seed=1
+    task=4 persona=1 trial=3/5 seed=2
+    task=4 persona=1 trial=4/5 seed=3
+    task=4 persona=1 trial=5/5 seed=4
+    task=4 persona=2 trial=1/5 seed=0
+    task=4 persona=2 trial=2/5 seed=1
+    task=4 persona=2 trial=3/5 seed=2
+    task=4 persona=2 trial=4/5 seed=3
+    task=4 persona=2 trial=5/5 seed=4
+    task=4 persona=3 trial=1/5 seed=0
+    task=4 persona=3 trial=2/5 seed=1
+    task=4 persona=3 trial=3/5 seed=2
+    task=4 persona=3 trial=4/5 seed=3
+    task=4 persona=3 trial=5/5 seed=4
+    task=4 persona=4 trial=1/5 seed=0
+    task=4 persona=4 trial=2/5 seed=1
+    task=4 persona=4 trial=3/5 seed=2
+    task=4 persona=4 trial=4/5 seed=3
+    task=4 persona=4 trial=5/5 seed=4
+    task=4 persona=5 trial=1/5 seed=0
+    task=4 persona=5 trial=2/5 seed=1
+    task=4 persona=5 trial=3/5 seed=2
+    task=4 persona=5 trial=4/5 seed=3
+    task=4 persona=5 trial=5/5 seed=4
+    → task=4 model avg (5 persona(s)): qwk=0.2354  acc=0.7551
+
+  ── task 5 ──
+    [human] task=5 persona=human trial=1/5 seed=0
+    [human] task=5 persona=human trial=2/5 seed=1
+    [human] task=5 persona=human trial=3/5 seed=2
+    [human] task=5 persona=human trial=4/5 seed=3
+    [human] task=5 persona=human trial=5/5 seed=4
+    → [human] task=5: qwk=0.4566  acc=0.7728
+    task=5 persona=1 trial=1/5 seed=0
+    task=5 persona=1 trial=2/5 seed=1
+    task=5 persona=1 trial=3/5 seed=2
+    task=5 persona=1 trial=4/5 seed=3
+    task=5 persona=1 trial=5/5 seed=4
+    task=5 persona=2 trial=1/5 seed=0
+    task=5 persona=2 trial=2/5 seed=1
+    task=5 persona=2 trial=3/5 seed=2
+    task=5 persona=2 trial=4/5 seed=3
+    task=5 persona=2 trial=5/5 seed=4
+    task=5 persona=3 trial=1/5 seed=0
+    task=5 persona=3 trial=2/5 seed=1
+    task=5 persona=3 trial=3/5 seed=2
+    task=5 persona=3 trial=4/5 seed=3
+    task=5 persona=3 trial=5/5 seed=4
+    task=5 persona=4 trial=1/5 seed=0
+    task=5 persona=4 trial=2/5 seed=1
+    task=5 persona=4 trial=3/5 seed=2
+    task=5 persona=4 trial=4/5 seed=3
+    task=5 persona=4 trial=5/5 seed=4
+    task=5 persona=5 trial=1/5 seed=0
+    task=5 persona=5 trial=2/5 seed=1
+    task=5 persona=5 trial=3/5 seed=2
+    task=5 persona=5 trial=4/5 seed=3
+    task=5 persona=5 trial=5/5 seed=4
+    task=5 persona=6 trial=1/5 seed=0
+    task=5 persona=6 trial=2/5 seed=1
+    task=5 persona=6 trial=3/5 seed=2
+    task=5 persona=6 trial=4/5 seed=3
+    task=5 persona=6 trial=5/5 seed=4
+    → task=5 model avg (6 persona(s)): qwk=0.5100  acc=0.7294
+
+  ── task 6 ──
+    [human] task=6 persona=human trial=1/5 seed=0
+    [human] task=6 persona=human trial=2/5 seed=1
+    [human] task=6 persona=human trial=3/5 seed=2
+    [human] task=6 persona=human trial=4/5 seed=3
+    [human] task=6 persona=human trial=5/5 seed=4
+    → [human] task=6: qwk=0.4653  acc=0.8297
+    task=6 persona=1 trial=1/5 seed=0
+    task=6 persona=1 trial=2/5 seed=1
+    task=6 persona=1 trial=3/5 seed=2
+    task=6 persona=1 trial=4/5 seed=3
+    task=6 persona=1 trial=5/5 seed=4
+    task=6 persona=2 trial=1/5 seed=0
+      [null] 1 sentinel record(s) (null-score responses excluded from grading) skipped in metrics
+    task=6 persona=2 trial=2/5 seed=1
+      [null] 1 sentinel record(s) (null-score responses excluded from grading) skipped in metrics
+    task=6 persona=2 trial=3/5 seed=2
+      [null] 1 sentinel record(s) (null-score responses excluded from grading) skipped in metrics
+    task=6 persona=2 trial=4/5 seed=3
+      [null] 1 sentinel record(s) (null-score responses excluded from grading) skipped in metrics
+    task=6 persona=2 trial=5/5 seed=4
+      [null] 1 sentinel record(s) (null-score responses excluded from grading) skipped in metrics
+    task=6 persona=3 trial=1/5 seed=0
+    task=6 persona=3 trial=2/5 seed=1
+    task=6 persona=3 trial=3/5 seed=2
+    task=6 persona=3 trial=4/5 seed=3
+    task=6 persona=3 trial=5/5 seed=4
+    task=6 persona=4 trial=1/5 seed=0
+    task=6 persona=4 trial=2/5 seed=1
+    task=6 persona=4 trial=3/5 seed=2
+    task=6 persona=4 trial=4/5 seed=3
+    task=6 persona=4 trial=5/5 seed=4
+    task=6 persona=5 trial=1/5 seed=0
+    task=6 persona=5 trial=2/5 seed=1
+    task=6 persona=5 trial=3/5 seed=2
+    task=6 persona=5 trial=4/5 seed=3
+    task=6 persona=5 trial=5/5 seed=4
+    task=6 persona=6 trial=1/5 seed=0
+    task=6 persona=6 trial=2/5 seed=1
+    task=6 persona=6 trial=3/5 seed=2
+    task=6 persona=6 trial=4/5 seed=3
+    task=6 persona=6 trial=5/5 seed=4
+    task=6 persona=7 trial=1/5 seed=0
+    task=6 persona=7 trial=2/5 seed=1
+    task=6 persona=7 trial=3/5 seed=2
+    task=6 persona=7 trial=4/5 seed=3
+    task=6 persona=7 trial=5/5 seed=4
+    → task=6 model avg (7 persona(s)): qwk=0.5822  acc=0.7284
+
+  ── task 7 ──
+    [human] task=7 persona=human trial=1/5 seed=0
+    [human] task=7 persona=human trial=2/5 seed=1
+    [human] task=7 persona=human trial=3/5 seed=2
+    [human] task=7 persona=human trial=4/5 seed=3
+    [human] task=7 persona=human trial=5/5 seed=4
+    → [human] task=7: qwk=0.2976  acc=0.5369
+    task=7 persona=1 trial=1/5 seed=0
+    task=7 persona=1 trial=2/5 seed=1
+    task=7 persona=1 trial=3/5 seed=2
+    task=7 persona=1 trial=4/5 seed=3
+    task=7 persona=1 trial=5/5 seed=4
+    task=7 persona=2 trial=1/5 seed=0
+    task=7 persona=2 trial=2/5 seed=1
+    task=7 persona=2 trial=3/5 seed=2
+    task=7 persona=2 trial=4/5 seed=3
+    task=7 persona=2 trial=5/5 seed=4
+    task=7 persona=3 trial=1/5 seed=0
+    task=7 persona=3 trial=2/5 seed=1
+    task=7 persona=3 trial=3/5 seed=2
+    task=7 persona=3 trial=4/5 seed=3
+    task=7 persona=3 trial=5/5 seed=4
+    task=7 persona=4 trial=1/5 seed=0
+    task=7 persona=4 trial=2/5 seed=1
+    task=7 persona=4 trial=3/5 seed=2
+    task=7 persona=4 trial=4/5 seed=3
+    task=7 persona=4 trial=5/5 seed=4
+    task=7 persona=5 trial=1/5 seed=0
+    task=7 persona=5 trial=2/5 seed=1
+    task=7 persona=5 trial=3/5 seed=2
+    task=7 persona=5 trial=4/5 seed=3
+    task=7 persona=5 trial=5/5 seed=4
+    task=7 persona=6 trial=1/5 seed=0
+    task=7 persona=6 trial=2/5 seed=1
+    task=7 persona=6 trial=3/5 seed=2
+    task=7 persona=6 trial=4/5 seed=3
+    task=7 persona=6 trial=5/5 seed=4
+    task=7 persona=7 trial=1/5 seed=0
+    task=7 persona=7 trial=2/5 seed=1
+    task=7 persona=7 trial=3/5 seed=2
+    task=7 persona=7 trial=4/5 seed=3
+    task=7 persona=7 trial=5/5 seed=4
+    task=7 persona=8 trial=1/5 seed=0
+    task=7 persona=8 trial=2/5 seed=1
+    task=7 persona=8 trial=3/5 seed=2
+    task=7 persona=8 trial=4/5 seed=3
+    task=7 persona=8 trial=5/5 seed=4
+    task=7 persona=9 trial=1/5 seed=0
+    task=7 persona=9 trial=2/5 seed=1
+    task=7 persona=9 trial=3/5 seed=2
+    task=7 persona=9 trial=4/5 seed=3
+    task=7 persona=9 trial=5/5 seed=4
+    task=7 persona=10 trial=1/5 seed=0
+    task=7 persona=10 trial=2/5 seed=1
+    task=7 persona=10 trial=3/5 seed=2
+    task=7 persona=10 trial=4/5 seed=3
+    task=7 persona=10 trial=5/5 seed=4
+    → task=7 model avg (10 persona(s)): qwk=0.1528  acc=0.7258
+
+  ── task 8 ──
+    [human] task=8 persona=human trial=1/5 seed=0
+    [human] task=8 persona=human trial=2/5 seed=1
+    [human] task=8 persona=human trial=3/5 seed=2
+    [human] task=8 persona=human trial=4/5 seed=3
+    [human] task=8 persona=human trial=5/5 seed=4
+    → [human] task=8: qwk=0.2505  acc=0.5239
+    task=8 persona=1 trial=1/5 seed=0
+    task=8 persona=1 trial=2/5 seed=1
+    task=8 persona=1 trial=3/5 seed=2
+    task=8 persona=1 trial=4/5 seed=3
+    task=8 persona=1 trial=5/5 seed=4
+    task=8 persona=2 trial=1/5 seed=0
+    task=8 persona=2 trial=2/5 seed=1
+    task=8 persona=2 trial=3/5 seed=2
+    task=8 persona=2 trial=4/5 seed=3
+    task=8 persona=2 trial=5/5 seed=4
+    task=8 persona=3 trial=1/5 seed=0
+      [null] 1 sentinel record(s) (null-score responses excluded from grading) skipped in metrics
+    task=8 persona=3 trial=2/5 seed=1
+      [null] 1 sentinel record(s) (null-score responses excluded from grading) skipped in metrics
+    task=8 persona=3 trial=3/5 seed=2
+      [null] 1 sentinel record(s) (null-score responses excluded from grading) skipped in metrics
+    task=8 persona=3 trial=4/5 seed=3
+      [null] 1 sentinel record(s) (null-score responses excluded from grading) skipped in metrics
+    task=8 persona=3 trial=5/5 seed=4
+      [null] 1 sentinel record(s) (null-score responses excluded from grading) skipped in metrics
+    task=8 persona=4 trial=1/5 seed=0
+    task=8 persona=4 trial=2/5 seed=1
+    task=8 persona=4 trial=3/5 seed=2
+    task=8 persona=4 trial=4/5 seed=3
+    task=8 persona=4 trial=5/5 seed=4
+    task=8 persona=5 trial=1/5 seed=0
+    task=8 persona=5 trial=2/5 seed=1
+    task=8 persona=5 trial=3/5 seed=2
+    task=8 persona=5 trial=4/5 seed=3
+    task=8 persona=5 trial=5/5 seed=4
+    → task=8 model avg (5 persona(s)): qwk=0.1188  acc=0.8286
+
+  ── task 9 ──
+    [human] task=9 persona=human trial=1/5 seed=0
+    [human] task=9 persona=human trial=2/5 seed=1
+    [human] task=9 persona=human trial=3/5 seed=2
+    [human] task=9 persona=human trial=4/5 seed=3
+    [human] task=9 persona=human trial=5/5 seed=4
+    → [human] task=9: qwk=0.4713  acc=0.5846
+    task=9 persona=1 trial=1/5 seed=0
+    task=9 persona=1 trial=2/5 seed=1
+    task=9 persona=1 trial=3/5 seed=2
+    task=9 persona=1 trial=4/5 seed=3
+    task=9 persona=1 trial=5/5 seed=4
+    task=9 persona=2 trial=1/5 seed=0
+    task=9 persona=2 trial=2/5 seed=1
+    task=9 persona=2 trial=3/5 seed=2
+    task=9 persona=2 trial=4/5 seed=3
+    task=9 persona=2 trial=5/5 seed=4
+    task=9 persona=3 trial=1/5 seed=0
+    task=9 persona=3 trial=2/5 seed=1
+    task=9 persona=3 trial=3/5 seed=2
+    task=9 persona=3 trial=4/5 seed=3
+    task=9 persona=3 trial=5/5 seed=4
+    task=9 persona=4 trial=1/5 seed=0
+    task=9 persona=4 trial=2/5 seed=1
+    task=9 persona=4 trial=3/5 seed=2
+    task=9 persona=4 trial=4/5 seed=3
+    task=9 persona=4 trial=5/5 seed=4
+    task=9 persona=5 trial=1/5 seed=0
+    task=9 persona=5 trial=2/5 seed=1
+    task=9 persona=5 trial=3/5 seed=2
+    task=9 persona=5 trial=4/5 seed=3
+    task=9 persona=5 trial=5/5 seed=4
+    task=9 persona=6 trial=1/5 seed=0
+    task=9 persona=6 trial=2/5 seed=1
+    task=9 persona=6 trial=3/5 seed=2
+    task=9 persona=6 trial=4/5 seed=3
+    task=9 persona=6 trial=5/5 seed=4
+    task=9 persona=7 trial=1/5 seed=0
+    task=9 persona=7 trial=2/5 seed=1
+    task=9 persona=7 trial=3/5 seed=2
+    task=9 persona=7 trial=4/5 seed=3
+    task=9 persona=7 trial=5/5 seed=4
+    → task=9 model avg (7 persona(s)): qwk=0.3182  acc=0.7178
+
+  ── task 10 ──
+    [human] task=10 persona=human trial=1/5 seed=0
+    [human] task=10 persona=human trial=2/5 seed=1
+    [human] task=10 persona=human trial=3/5 seed=2
+    [human] task=10 persona=human trial=4/5 seed=3
+    [human] task=10 persona=human trial=5/5 seed=4
+    → [human] task=10: qwk=0.4828  acc=0.6487
+    task=10 persona=1 trial=1/5 seed=0
+    task=10 persona=1 trial=2/5 seed=1
+    task=10 persona=1 trial=3/5 seed=2
+    task=10 persona=1 trial=4/5 seed=3
+    task=10 persona=1 trial=5/5 seed=4
+    task=10 persona=2 trial=1/5 seed=0
+    task=10 persona=2 trial=2/5 seed=1
+    task=10 persona=2 trial=3/5 seed=2
+    task=10 persona=2 trial=4/5 seed=3
+    task=10 persona=2 trial=5/5 seed=4
+    task=10 persona=3 trial=1/5 seed=0
+    task=10 persona=3 trial=2/5 seed=1
+    task=10 persona=3 trial=3/5 seed=2
+    task=10 persona=3 trial=4/5 seed=3
+    task=10 persona=3 trial=5/5 seed=4
+    task=10 persona=4 trial=1/5 seed=0
+    task=10 persona=4 trial=2/5 seed=1
+    task=10 persona=4 trial=3/5 seed=2
+    task=10 persona=4 trial=4/5 seed=3
+    task=10 persona=4 trial=5/5 seed=4
+    task=10 persona=5 trial=1/5 seed=0
+    task=10 persona=5 trial=2/5 seed=1
+    task=10 persona=5 trial=3/5 seed=2
+    task=10 persona=5 trial=4/5 seed=3
+    task=10 persona=5 trial=5/5 seed=4
+    task=10 persona=6 trial=1/5 seed=0
+    task=10 persona=6 trial=2/5 seed=1
+    task=10 persona=6 trial=3/5 seed=2
+    task=10 persona=6 trial=4/5 seed=3
+    task=10 persona=6 trial=5/5 seed=4
+    task=10 persona=7 trial=1/5 seed=0
+    task=10 persona=7 trial=2/5 seed=1
+    task=10 persona=7 trial=3/5 seed=2
+    task=10 persona=7 trial=4/5 seed=3
+    task=10 persona=7 trial=5/5 seed=4
+    task=10 persona=8 trial=1/5 seed=0
+    task=10 persona=8 trial=2/5 seed=1
+    task=10 persona=8 trial=3/5 seed=2
+    task=10 persona=8 trial=4/5 seed=3
+    task=10 persona=8 trial=5/5 seed=4
+    → task=10 model avg (8 persona(s)): qwk=0.4231  acc=0.7731
+
+  ✓ KNN Upfront Reveal Baseline | budget100_noexpl
+    model overall: qwk=0.3207  acc=0.6875  |  human (informational): qwk=0.3778  acc=0.5882
+
+  Agent: KNN Dynamic Reveal Baseline
+
+  ── task 1 ──
+    [human] task=1 persona=human trial=1/5 seed=0
+    [human] task=1 persona=human trial=2/5 seed=1
+    [human] task=1 persona=human trial=3/5 seed=2
+    [human] task=1 persona=human trial=4/5 seed=3
+    [human] task=1 persona=human trial=5/5 seed=4
+    → [human] task=1: qwk=0.4568  acc=0.4205
+    task=1 persona=1 trial=1/5 seed=0
+    task=1 persona=1 trial=2/5 seed=1
+    task=1 persona=1 trial=3/5 seed=2
+    task=1 persona=1 trial=4/5 seed=3
+    task=1 persona=1 trial=5/5 seed=4
+    task=1 persona=2 trial=1/5 seed=0
+    task=1 persona=2 trial=2/5 seed=1
+    task=1 persona=2 trial=3/5 seed=2
+    task=1 persona=2 trial=4/5 seed=3
+    task=1 persona=2 trial=5/5 seed=4
+    task=1 persona=3 trial=1/5 seed=0
+    task=1 persona=3 trial=2/5 seed=1
+    task=1 persona=3 trial=3/5 seed=2
+    task=1 persona=3 trial=4/5 seed=3
+    task=1 persona=3 trial=5/5 seed=4
+    task=1 persona=4 trial=1/5 seed=0
+    task=1 persona=4 trial=2/5 seed=1
+    task=1 persona=4 trial=3/5 seed=2
+    task=1 persona=4 trial=4/5 seed=3
+    task=1 persona=4 trial=5/5 seed=4
+    task=1 persona=5 trial=1/5 seed=0
+    task=1 persona=5 trial=2/5 seed=1
+    task=1 persona=5 trial=3/5 seed=2
+    task=1 persona=5 trial=4/5 seed=3
+    task=1 persona=5 trial=5/5 seed=4
+    task=1 persona=6 trial=1/5 seed=0
+    task=1 persona=6 trial=2/5 seed=1
+    task=1 persona=6 trial=3/5 seed=2
+    task=1 persona=6 trial=4/5 seed=3
+    task=1 persona=6 trial=5/5 seed=4
+    task=1 persona=7 trial=1/5 seed=0
+    task=1 persona=7 trial=2/5 seed=1
+    task=1 persona=7 trial=3/5 seed=2
+    task=1 persona=7 trial=4/5 seed=3
+    task=1 persona=7 trial=5/5 seed=4
+    → task=1 model avg (7 persona(s)): qwk=0.4281  acc=0.4467
+
+  ── task 2 ──
+    [human] task=2 persona=human trial=1/5 seed=0
+    [human] task=2 persona=human trial=2/5 seed=1
+    [human] task=2 persona=human trial=3/5 seed=2
+    [human] task=2 persona=human trial=4/5 seed=3
+    [human] task=2 persona=human trial=5/5 seed=4
+    → [human] task=2: qwk=0.3367  acc=0.4073
+    task=2 persona=1 trial=1/5 seed=0
+    task=2 persona=1 trial=2/5 seed=1
+    task=2 persona=1 trial=3/5 seed=2
+    task=2 persona=1 trial=4/5 seed=3
+    task=2 persona=1 trial=5/5 seed=4
+    task=2 persona=2 trial=1/5 seed=0
+    task=2 persona=2 trial=2/5 seed=1
+    task=2 persona=2 trial=3/5 seed=2
+    task=2 persona=2 trial=4/5 seed=3
+    task=2 persona=2 trial=5/5 seed=4
+    task=2 persona=3 trial=1/5 seed=0
+    task=2 persona=3 trial=2/5 seed=1
+    task=2 persona=3 trial=3/5 seed=2
+    task=2 persona=3 trial=4/5 seed=3
+    task=2 persona=3 trial=5/5 seed=4
+    task=2 persona=4 trial=1/5 seed=0
+    task=2 persona=4 trial=2/5 seed=1
+    task=2 persona=4 trial=3/5 seed=2
+    task=2 persona=4 trial=4/5 seed=3
+    task=2 persona=4 trial=5/5 seed=4
+    task=2 persona=5 trial=1/5 seed=0
+    task=2 persona=5 trial=2/5 seed=1
+    task=2 persona=5 trial=3/5 seed=2
+    task=2 persona=5 trial=4/5 seed=3
+    task=2 persona=5 trial=5/5 seed=4
+    task=2 persona=6 trial=1/5 seed=0
+    task=2 persona=6 trial=2/5 seed=1
+    task=2 persona=6 trial=3/5 seed=2
+    task=2 persona=6 trial=4/5 seed=3
+    task=2 persona=6 trial=5/5 seed=4
+    task=2 persona=7 trial=1/5 seed=0
+    task=2 persona=7 trial=2/5 seed=1
+    task=2 persona=7 trial=3/5 seed=2
+    task=2 persona=7 trial=4/5 seed=3
+    task=2 persona=7 trial=5/5 seed=4
+    → task=2 model avg (7 persona(s)): qwk=0.2445  acc=0.4906
+
+  ── task 3 ──
+    [human] task=3 persona=human trial=1/5 seed=0
+    [human] task=3 persona=human trial=2/5 seed=1
+    [human] task=3 persona=human trial=3/5 seed=2
+    [human] task=3 persona=human trial=4/5 seed=3
+    [human] task=3 persona=human trial=5/5 seed=4
+    → [human] task=3: qwk=0.2332  acc=0.5792
+    task=3 persona=1 trial=1/5 seed=0
+    task=3 persona=1 trial=2/5 seed=1
+    task=3 persona=1 trial=3/5 seed=2
+    task=3 persona=1 trial=4/5 seed=3
+    task=3 persona=1 trial=5/5 seed=4
+    task=3 persona=2 trial=1/5 seed=0
+    task=3 persona=2 trial=2/5 seed=1
+    task=3 persona=2 trial=3/5 seed=2
+    task=3 persona=2 trial=4/5 seed=3
+    task=3 persona=2 trial=5/5 seed=4
+    task=3 persona=3 trial=1/5 seed=0
+    task=3 persona=3 trial=2/5 seed=1
+    task=3 persona=3 trial=3/5 seed=2
+    task=3 persona=3 trial=4/5 seed=3
+    task=3 persona=3 trial=5/5 seed=4
+    task=3 persona=4 trial=1/5 seed=0
+    task=3 persona=4 trial=2/5 seed=1
+    task=3 persona=4 trial=3/5 seed=2
+    task=3 persona=4 trial=4/5 seed=3
+    task=3 persona=4 trial=5/5 seed=4
+    task=3 persona=5 trial=1/5 seed=0
+    task=3 persona=5 trial=2/5 seed=1
+    task=3 persona=5 trial=3/5 seed=2
+    task=3 persona=5 trial=4/5 seed=3
+    task=3 persona=5 trial=5/5 seed=4
+    task=3 persona=6 trial=1/5 seed=0
+    task=3 persona=6 trial=2/5 seed=1
+    task=3 persona=6 trial=3/5 seed=2
+    task=3 persona=6 trial=4/5 seed=3
+    task=3 persona=6 trial=5/5 seed=4
+    task=3 persona=7 trial=1/5 seed=0
+    task=3 persona=7 trial=2/5 seed=1
+    task=3 persona=7 trial=3/5 seed=2
+    task=3 persona=7 trial=4/5 seed=3
+    task=3 persona=7 trial=5/5 seed=4
+    → task=3 model avg (7 persona(s)): qwk=0.2656  acc=0.7023
+
+  ── task 4 ──
+    [human] task=4 persona=human trial=1/5 seed=0
+    [human] task=4 persona=human trial=2/5 seed=1
+    [human] task=4 persona=human trial=3/5 seed=2
+    [human] task=4 persona=human trial=4/5 seed=3
+    [human] task=4 persona=human trial=5/5 seed=4
+    → [human] task=4: qwk=0.3368  acc=0.6153
+    task=4 persona=1 trial=1/5 seed=0
+    task=4 persona=1 trial=2/5 seed=1
+    task=4 persona=1 trial=3/5 seed=2
+    task=4 persona=1 trial=4/5 seed=3
+    task=4 persona=1 trial=5/5 seed=4
+    task=4 persona=2 trial=1/5 seed=0
+    task=4 persona=2 trial=2/5 seed=1
+    task=4 persona=2 trial=3/5 seed=2
+    task=4 persona=2 trial=4/5 seed=3
+    task=4 persona=2 trial=5/5 seed=4
+    task=4 persona=3 trial=1/5 seed=0
+    task=4 persona=3 trial=2/5 seed=1
+    task=4 persona=3 trial=3/5 seed=2
+    task=4 persona=3 trial=4/5 seed=3
+    task=4 persona=3 trial=5/5 seed=4
+    task=4 persona=4 trial=1/5 seed=0
+    task=4 persona=4 trial=2/5 seed=1
+    task=4 persona=4 trial=3/5 seed=2
+    task=4 persona=4 trial=4/5 seed=3
+    task=4 persona=4 trial=5/5 seed=4
+    task=4 persona=5 trial=1/5 seed=0
+    task=4 persona=5 trial=2/5 seed=1
+    task=4 persona=5 trial=3/5 seed=2
+    task=4 persona=5 trial=4/5 seed=3
+    task=4 persona=5 trial=5/5 seed=4
+    → task=4 model avg (5 persona(s)): qwk=0.2587  acc=0.7528
+
+  ── task 5 ──
+    [human] task=5 persona=human trial=1/5 seed=0
+    [human] task=5 persona=human trial=2/5 seed=1
+    [human] task=5 persona=human trial=3/5 seed=2
+    [human] task=5 persona=human trial=4/5 seed=3
+    [human] task=5 persona=human trial=5/5 seed=4
+    → [human] task=5: qwk=0.5428  acc=0.7516
+    task=5 persona=1 trial=1/5 seed=0
+    task=5 persona=1 trial=2/5 seed=1
+    task=5 persona=1 trial=3/5 seed=2
+    task=5 persona=1 trial=4/5 seed=3
+    task=5 persona=1 trial=5/5 seed=4
+    task=5 persona=2 trial=1/5 seed=0
+    task=5 persona=2 trial=2/5 seed=1
+    task=5 persona=2 trial=3/5 seed=2
+    task=5 persona=2 trial=4/5 seed=3
+    task=5 persona=2 trial=5/5 seed=4
+    task=5 persona=3 trial=1/5 seed=0
+    task=5 persona=3 trial=2/5 seed=1
+    task=5 persona=3 trial=3/5 seed=2
+    task=5 persona=3 trial=4/5 seed=3
+    task=5 persona=3 trial=5/5 seed=4
+    task=5 persona=4 trial=1/5 seed=0
+    task=5 persona=4 trial=2/5 seed=1
+    task=5 persona=4 trial=3/5 seed=2
+    task=5 persona=4 trial=4/5 seed=3
+    task=5 persona=4 trial=5/5 seed=4
+    task=5 persona=5 trial=1/5 seed=0
+    task=5 persona=5 trial=2/5 seed=1
+    task=5 persona=5 trial=3/5 seed=2
+    task=5 persona=5 trial=4/5 seed=3
+    task=5 persona=5 trial=5/5 seed=4
+    task=5 persona=6 trial=1/5 seed=0
+    task=5 persona=6 trial=2/5 seed=1
+    task=5 persona=6 trial=3/5 seed=2
+    task=5 persona=6 trial=4/5 seed=3
+    task=5 persona=6 trial=5/5 seed=4
+    → task=5 model avg (6 persona(s)): qwk=0.5220  acc=0.7237
+
+  ── task 6 ──
+    [human] task=6 persona=human trial=1/5 seed=0
+    [human] task=6 persona=human trial=2/5 seed=1
+    [human] task=6 persona=human trial=3/5 seed=2
+    [human] task=6 persona=human trial=4/5 seed=3
+    [human] task=6 persona=human trial=5/5 seed=4
+    → [human] task=6: qwk=0.5770  acc=0.8345
+    task=6 persona=1 trial=1/5 seed=0
+    task=6 persona=1 trial=2/5 seed=1
+    task=6 persona=1 trial=3/5 seed=2
+    task=6 persona=1 trial=4/5 seed=3
+    task=6 persona=1 trial=5/5 seed=4
+    task=6 persona=2 trial=1/5 seed=0
+      [null] 1 sentinel record(s) (null-score responses excluded from grading) skipped in metrics
+    task=6 persona=2 trial=2/5 seed=1
+      [null] 1 sentinel record(s) (null-score responses excluded from grading) skipped in metrics
+    task=6 persona=2 trial=3/5 seed=2
+      [null] 1 sentinel record(s) (null-score responses excluded from grading) skipped in metrics
+    task=6 persona=2 trial=4/5 seed=3
+      [null] 1 sentinel record(s) (null-score responses excluded from grading) skipped in metrics
+    task=6 persona=2 trial=5/5 seed=4
+      [null] 1 sentinel record(s) (null-score responses excluded from grading) skipped in metrics
+    task=6 persona=3 trial=1/5 seed=0
+    task=6 persona=3 trial=2/5 seed=1
+    task=6 persona=3 trial=3/5 seed=2
+    task=6 persona=3 trial=4/5 seed=3
+    task=6 persona=3 trial=5/5 seed=4
+    task=6 persona=4 trial=1/5 seed=0
+    task=6 persona=4 trial=2/5 seed=1
+    task=6 persona=4 trial=3/5 seed=2
+    task=6 persona=4 trial=4/5 seed=3
+    task=6 persona=4 trial=5/5 seed=4
+    task=6 persona=5 trial=1/5 seed=0
+    task=6 persona=5 trial=2/5 seed=1
+    task=6 persona=5 trial=3/5 seed=2
+    task=6 persona=5 trial=4/5 seed=3
+    task=6 persona=5 trial=5/5 seed=4
+    task=6 persona=6 trial=1/5 seed=0
+    task=6 persona=6 trial=2/5 seed=1
+    task=6 persona=6 trial=3/5 seed=2
+    task=6 persona=6 trial=4/5 seed=3
+    task=6 persona=6 trial=5/5 seed=4
+    task=6 persona=7 trial=1/5 seed=0
+    task=6 persona=7 trial=2/5 seed=1
+    task=6 persona=7 trial=3/5 seed=2
+    task=6 persona=7 trial=4/5 seed=3
+    task=6 persona=7 trial=5/5 seed=4
+    → task=6 model avg (7 persona(s)): qwk=0.6171  acc=0.7084
+
+  ── task 7 ──
+    [human] task=7 persona=human trial=1/5 seed=0
+    [human] task=7 persona=human trial=2/5 seed=1
+    [human] task=7 persona=human trial=3/5 seed=2
+    [human] task=7 persona=human trial=4/5 seed=3
+    [human] task=7 persona=human trial=5/5 seed=4
+    → [human] task=7: qwk=0.3240  acc=0.5293
+    task=7 persona=1 trial=1/5 seed=0
+    task=7 persona=1 trial=2/5 seed=1
+    task=7 persona=1 trial=3/5 seed=2
+    task=7 persona=1 trial=4/5 seed=3
+    task=7 persona=1 trial=5/5 seed=4
+    task=7 persona=2 trial=1/5 seed=0
+    task=7 persona=2 trial=2/5 seed=1
+    task=7 persona=2 trial=3/5 seed=2
+    task=7 persona=2 trial=4/5 seed=3
+    task=7 persona=2 trial=5/5 seed=4
+    task=7 persona=3 trial=1/5 seed=0
+    task=7 persona=3 trial=2/5 seed=1
+    task=7 persona=3 trial=3/5 seed=2
+    task=7 persona=3 trial=4/5 seed=3
+    task=7 persona=3 trial=5/5 seed=4
+    task=7 persona=4 trial=1/5 seed=0
+    task=7 persona=4 trial=2/5 seed=1
+    task=7 persona=4 trial=3/5 seed=2
+    task=7 persona=4 trial=4/5 seed=3
+    task=7 persona=4 trial=5/5 seed=4
+    task=7 persona=5 trial=1/5 seed=0
+    task=7 persona=5 trial=2/5 seed=1
+    task=7 persona=5 trial=3/5 seed=2
+    task=7 persona=5 trial=4/5 seed=3
+    task=7 persona=5 trial=5/5 seed=4
+    task=7 persona=6 trial=1/5 seed=0
+    task=7 persona=6 trial=2/5 seed=1
+    task=7 persona=6 trial=3/5 seed=2
+    task=7 persona=6 trial=4/5 seed=3
+    task=7 persona=6 trial=5/5 seed=4
+    task=7 persona=7 trial=1/5 seed=0
+    task=7 persona=7 trial=2/5 seed=1
+    task=7 persona=7 trial=3/5 seed=2
+    task=7 persona=7 trial=4/5 seed=3
+    task=7 persona=7 trial=5/5 seed=4
+    task=7 persona=8 trial=1/5 seed=0
+    task=7 persona=8 trial=2/5 seed=1
+    task=7 persona=8 trial=3/5 seed=2
+    task=7 persona=8 trial=4/5 seed=3
+    task=7 persona=8 trial=5/5 seed=4
+    task=7 persona=9 trial=1/5 seed=0
+    task=7 persona=9 trial=2/5 seed=1
+    task=7 persona=9 trial=3/5 seed=2
+    task=7 persona=9 trial=4/5 seed=3
+    task=7 persona=9 trial=5/5 seed=4
+    task=7 persona=10 trial=1/5 seed=0
+    task=7 persona=10 trial=2/5 seed=1
+    task=7 persona=10 trial=3/5 seed=2
+    task=7 persona=10 trial=4/5 seed=3
+    task=7 persona=10 trial=5/5 seed=4
+    → task=7 model avg (10 persona(s)): qwk=0.2081  acc=0.7254
+
+  ── task 8 ──
+    [human] task=8 persona=human trial=1/5 seed=0
+    [human] task=8 persona=human trial=2/5 seed=1
+    [human] task=8 persona=human trial=3/5 seed=2
+    [human] task=8 persona=human trial=4/5 seed=3
+    [human] task=8 persona=human trial=5/5 seed=4
+    → [human] task=8: qwk=0.3124  acc=0.5329
+    task=8 persona=1 trial=1/5 seed=0
+    task=8 persona=1 trial=2/5 seed=1
+    task=8 persona=1 trial=3/5 seed=2
+    task=8 persona=1 trial=4/5 seed=3
+    task=8 persona=1 trial=5/5 seed=4
+    task=8 persona=2 trial=1/5 seed=0
+    task=8 persona=2 trial=2/5 seed=1
+    task=8 persona=2 trial=3/5 seed=2
+    task=8 persona=2 trial=4/5 seed=3
+    task=8 persona=2 trial=5/5 seed=4
+    task=8 persona=3 trial=1/5 seed=0
+      [null] 1 sentinel record(s) (null-score responses excluded from grading) skipped in metrics
+    task=8 persona=3 trial=2/5 seed=1
+      [null] 1 sentinel record(s) (null-score responses excluded from grading) skipped in metrics
+    task=8 persona=3 trial=3/5 seed=2
+      [null] 1 sentinel record(s) (null-score responses excluded from grading) skipped in metrics
+    task=8 persona=3 trial=4/5 seed=3
+      [null] 1 sentinel record(s) (null-score responses excluded from grading) skipped in metrics
+    task=8 persona=3 trial=5/5 seed=4
+      [null] 1 sentinel record(s) (null-score responses excluded from grading) skipped in metrics
+    task=8 persona=4 trial=1/5 seed=0
+    task=8 persona=4 trial=2/5 seed=1
+    task=8 persona=4 trial=3/5 seed=2
+    task=8 persona=4 trial=4/5 seed=3
+    task=8 persona=4 trial=5/5 seed=4
+    task=8 persona=5 trial=1/5 seed=0
+    task=8 persona=5 trial=2/5 seed=1
+    task=8 persona=5 trial=3/5 seed=2
+    task=8 persona=5 trial=4/5 seed=3
+    task=8 persona=5 trial=5/5 seed=4
+    → task=8 model avg (5 persona(s)): qwk=0.3041  acc=0.8371
+
+  ── task 9 ──
+    [human] task=9 persona=human trial=1/5 seed=0
+    [human] task=9 persona=human trial=2/5 seed=1
+    [human] task=9 persona=human trial=3/5 seed=2
+    [human] task=9 persona=human trial=4/5 seed=3
+    [human] task=9 persona=human trial=5/5 seed=4
+    → [human] task=9: qwk=0.5364  acc=0.5987
+    task=9 persona=1 trial=1/5 seed=0
+    task=9 persona=1 trial=2/5 seed=1
+    task=9 persona=1 trial=3/5 seed=2
+    task=9 persona=1 trial=4/5 seed=3
+    task=9 persona=1 trial=5/5 seed=4
+    task=9 persona=2 trial=1/5 seed=0
+    task=9 persona=2 trial=2/5 seed=1
+    task=9 persona=2 trial=3/5 seed=2
+    task=9 persona=2 trial=4/5 seed=3
+    task=9 persona=2 trial=5/5 seed=4
+    task=9 persona=3 trial=1/5 seed=0
+    task=9 persona=3 trial=2/5 seed=1
+    task=9 persona=3 trial=3/5 seed=2
+    task=9 persona=3 trial=4/5 seed=3
+    task=9 persona=3 trial=5/5 seed=4
+    task=9 persona=4 trial=1/5 seed=0
+    task=9 persona=4 trial=2/5 seed=1
+    task=9 persona=4 trial=3/5 seed=2
+    task=9 persona=4 trial=4/5 seed=3
+    task=9 persona=4 trial=5/5 seed=4
+    task=9 persona=5 trial=1/5 seed=0
+    task=9 persona=5 trial=2/5 seed=1
+    task=9 persona=5 trial=3/5 seed=2
+    task=9 persona=5 trial=4/5 seed=3
+    task=9 persona=5 trial=5/5 seed=4
+    task=9 persona=6 trial=1/5 seed=0
+    task=9 persona=6 trial=2/5 seed=1
+    task=9 persona=6 trial=3/5 seed=2
+    task=9 persona=6 trial=4/5 seed=3
+    task=9 persona=6 trial=5/5 seed=4
+    task=9 persona=7 trial=1/5 seed=0
+    task=9 persona=7 trial=2/5 seed=1
+    task=9 persona=7 trial=3/5 seed=2
+    task=9 persona=7 trial=4/5 seed=3
+    task=9 persona=7 trial=5/5 seed=4
+    → task=9 model avg (7 persona(s)): qwk=0.3238  acc=0.7239
+
+  ── task 10 ──
+    [human] task=10 persona=human trial=1/5 seed=0
+    [human] task=10 persona=human trial=2/5 seed=1
+    [human] task=10 persona=human trial=3/5 seed=2
+    [human] task=10 persona=human trial=4/5 seed=3
+    [human] task=10 persona=human trial=5/5 seed=4
+    → [human] task=10: qwk=0.4529  acc=0.6337
+    task=10 persona=1 trial=1/5 seed=0
+    task=10 persona=1 trial=2/5 seed=1
+    task=10 persona=1 trial=3/5 seed=2
+    task=10 persona=1 trial=4/5 seed=3
+    task=10 persona=1 trial=5/5 seed=4
+    task=10 persona=2 trial=1/5 seed=0
+    task=10 persona=2 trial=2/5 seed=1
+    task=10 persona=2 trial=3/5 seed=2
+    task=10 persona=2 trial=4/5 seed=3
+    task=10 persona=2 trial=5/5 seed=4
+    task=10 persona=3 trial=1/5 seed=0
+    task=10 persona=3 trial=2/5 seed=1
+    task=10 persona=3 trial=3/5 seed=2
+    task=10 persona=3 trial=4/5 seed=3
+    task=10 persona=3 trial=5/5 seed=4
+    task=10 persona=4 trial=1/5 seed=0
+    task=10 persona=4 trial=2/5 seed=1
+    task=10 persona=4 trial=3/5 seed=2
+    task=10 persona=4 trial=4/5 seed=3
+    task=10 persona=4 trial=5/5 seed=4
+    task=10 persona=5 trial=1/5 seed=0
+    task=10 persona=5 trial=2/5 seed=1
+    task=10 persona=5 trial=3/5 seed=2
+    task=10 persona=5 trial=4/5 seed=3
+    task=10 persona=5 trial=5/5 seed=4
+    task=10 persona=6 trial=1/5 seed=0
+    task=10 persona=6 trial=2/5 seed=1
+    task=10 persona=6 trial=3/5 seed=2
+    task=10 persona=6 trial=4/5 seed=3
+    task=10 persona=6 trial=5/5 seed=4
+    task=10 persona=7 trial=1/5 seed=0
+    task=10 persona=7 trial=2/5 seed=1
+    task=10 persona=7 trial=3/5 seed=2
+    task=10 persona=7 trial=4/5 seed=3
+    task=10 persona=7 trial=5/5 seed=4
+    task=10 persona=8 trial=1/5 seed=0
+    task=10 persona=8 trial=2/5 seed=1
+    task=10 persona=8 trial=3/5 seed=2
+    task=10 persona=8 trial=4/5 seed=3
+    task=10 persona=8 trial=5/5 seed=4
+    → task=10 model avg (8 persona(s)): qwk=0.4441  acc=0.7769
+
+  ✓ KNN Dynamic Reveal Baseline | budget100_noexpl
+    model overall: qwk=0.3616  acc=0.6888  |  human (informational): qwk=0.4109  acc=0.5903
+
+========================================================================
+CROSS-AGENT / CROSS-CONFIG SUMMARY  (model personas only)
+========================================================================
+Config                           Agent                                       qwk       acc
+──────────────────────────────────────────────────────────────────────────────────────────
+budget100_noexpl                 Mode Baseline                            0.0673    0.6602
+budget100_noexpl                 Bag-of-Words Upfront Reveal Baseline     0.2782    0.6787
+budget100_noexpl                 Bag-of-Words Dynamic Reveal Baseline     0.3025    0.6706
+budget100_noexpl                 KNN Upfront Reveal Baseline              0.3207    0.6875
+budget100_noexpl                 KNN Dynamic Reveal Baseline              0.3616    0.6888
+
+Outputs written to: c:\Users\bogle\Google Drive (ebogle@stanford.edu)\2025-2026\Winter\CS 525\Project\code\evaluation\eval_outputs\20260311_213420
